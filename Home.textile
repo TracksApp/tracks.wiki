@@ -1,1 +1,5 @@
-Welcome to the tracks wiki!
+I'm just testing the repository at the moment, so this version might not keep up with the main subversion repository until (or if!) we decide to switch over completely to github.
+
+For now, use the "subversion repository":http://dev.rousette.org.uk/ to get the latest version.
+
+Thanks!
