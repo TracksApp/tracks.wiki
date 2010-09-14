@@ -20,6 +20,6 @@ Then attach my_feature.patch to a ticket.
 
 If you are on github, you can use the button to issue a pull request for your changes to be pulled into the main repository.
 
-If you've found a bug or got a feature to suggest, visit the Tracks "Assembla space":http://www.assembla.com/spaces/tracks-tickets/tickets and create a ticket. You'll need to create an account on Assembla (free), and then send an email to butshesagirl [at] rousette [dot] org [dot] uk with your Assembla username, asking to be added as a team member.
+If you've found a bug or got a feature to suggest, visit the Tracks "Assembla space":http://www.assembla.com/spaces/tracks-tickets/ and create a ticket. You'll need to create an account on Assembla (see "wiki":http://www.assembla.com/wiki/show/alWI9M0eWr3zoYab7jnrAJ for details of how to do this).
 
 Thanks!
