@@ -8,7 +8,11 @@ git clone git://github.com/bsag/tracks.git
 </code>
 </pre>
 
-Or you can sign up for a free account on github and fork Tracks using the convenient button. If (when!) you produce a cool new feature or fix a bug, create a patch. If you develop in a branch called 'experiment':
+Or you can sign up for a free account on github and fork Tracks using the convenient button. 
+
+For help with running the tests, see http://www.getontracks.org/wiki/Testing/
+
+If (when!) you produce a cool new feature or fix a bug, create a patch. If you develop in a branch called 'experiment':
 
 <pre>
 <code>
