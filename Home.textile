@@ -1,6 +1,6 @@
 h1. Welcome to the Tracks Wiki!
 
-This wiki is a repository for information about Tracks, partially provided by users. If you'd like to contribute, just ask the TracksApp owners if you can become a contributor (you just need a free GitHub account).
+This wiki is a repository for information about Tracks, partially provided by users. If you are a GitHub user, you can add or edit pages in this wiki.
 
 h2. Overview of Tracks
 
