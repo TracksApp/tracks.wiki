@@ -27,7 +27,6 @@ Installing Tracks on a webhost's server
 * [[Dreamhost]]
 * [[GoDaddy]]
 * [[Media Temple gs]]
-* [[Small Orange]]
 * [[Hostgator]]
 * [[Heroku]]
 * [[Bluehost]]
