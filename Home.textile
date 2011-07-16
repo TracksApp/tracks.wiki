@@ -4,7 +4,7 @@ To clone Tracks:
 <code>
 mkdir ~/dev/tracks
 cd ~/dev/tracks
-git clone git://github.com/bsag/tracks.git
+git clone git://github.com/TracksApp/tracks.git
 </code>
 </pre>
 
