@@ -95,7 +95,7 @@ There are some very clear and straightforward instructions for "Ubuntu Dapper Dr
 
 h2. Ubuntu 6.10 (Edgy Eft) Installation
 
-Here are some [url=https://help.ubuntu.com/community/RubyOnRails]clear instructions[/url] for getting rails and Edgy to play well together.
+Here are some "clear instructions":https://help.ubuntu.com/community/RubyOnRails for getting rails and Edgy to play well together.
 
 h2. Debian Subdirectory Installation
 
