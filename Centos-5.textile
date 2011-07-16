@@ -1,0 +1,3 @@
+h1. CentOS 5
+
+sparkyjf has written a "nice writup":http://www.rousette.org.uk/projects/forums/viewthread/295/ of installing Tracks 1.6 on CentOS 5 using Apache as a proxy. Includes SSL.
