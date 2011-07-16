@@ -1,0 +1,40 @@
+#!/sbin/sh
+#
+basedir=/opt/tracks-1.7
+
+if [ ! -d $basedir ]; then
+	exit 0
+fi
+
+case "$1" in
+'start')
+    cd $basedir
+	/usr/bin/ruby script/server -e production -d
+    echo `pgrep ruby` > webrick.pid
+	;;
+
+'stop')
+    cd $basedir
+    if [ -f webrick.pid ]; then
+        kill -9 `cat webrick.pid`
+        rm -f webrick.pid
+    fi
+	;;
+
+'restart')
+    cd $basedir
+    if [ -f webrick.pid ]; then
+        kill -9 `cat webrick.pid`
+        rm -f webrick.pid
+    fi
+	/usr/bin/ruby script/server -e production -d
+    echo `pgrep ruby` > webrick.pid
+	;;
+
+
+*)
+	echo "Usage: $0 { start | stop | restart }"
+	exit 1
+	;;
+esac
+exit 0
