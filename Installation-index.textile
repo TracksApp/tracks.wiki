@@ -10,7 +10,6 @@ h2. Specific instructions for various platforms:
 * [[Windows]]
 * [[Windows 7 64 bit]] 
 * [[Linux Debian]]
-* [[Linux General]]
 * [[Linux Ubuntu]]
 * [[Linux opensuse]]
 * [[FreeBSD]]
