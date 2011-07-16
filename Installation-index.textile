@@ -1,0 +1,37 @@
+h1. Installation Index
+
+h2. General requirements
+
+The most up-to-date instructions can be found in the manual on the "homepage":http://www.getontracks.org" You can run Tracks on your own (local) computer (MacOS X, Windows and Linux are all supported), or on your web host's server, in which case you will have access to Tracks from any internet connected computer. 
+
+h2. Specific instructions for various platforms:
+
+* [[MacOS X]]
+* [[Windows]] and on a USB-stick for Windows in this pdf: [[File:TracksWindowsUSBInstall.pdf]]
+* [[Windows 7 64 bit]] 
+* [[Linux Debian]]
+* [[Linux General]]
+* [[Linux Ubuntu]]
+* [[Linux opensuse]]
+* [[FreeBSD]]
+* [[Fedora]]
+* [[CentOS 5]]
+* [[Scientific Linux (RH5 clone)]]
+* [[Apache]]
+* [[OpenSolaris]]
+
+h2. Specific instructions for webhosters:
+
+Installing Tracks on a webhost's server
+
+* [[Dreamhost]]
+* [[GoDaddy]]
+* [[Media Temple gs]]
+* [[Small Orange]]
+* [[Hostgator]]
+* [[Heroku]]
+* [[Bluehost]]
+* [[Stablehost]]
+* [[Mavenhosting service - CentOS and cPanel]]
+
+for reference you can find a copy of the [[Database schema]] from 1.8devel. You may need to migrate it to the latest version though.
