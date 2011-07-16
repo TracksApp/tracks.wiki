@@ -1,0 +1,8 @@
+h1. Google Calendar integration
+
+You can set up Google Calendar to display your Tracks due dates:
+
+1. Copy the iCal link from "Calendar of due actions" page of your tracks installation.
+2. In Google Calendar, choose "add web address"
+3. Paste your iCal link into this field.
+4. Done, you can now rename your calendar and see it along with your other calendars in Google Calendar, you can also embed it, and share it with others, as with any other Calendar in Google Calendar.
