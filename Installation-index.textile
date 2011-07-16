@@ -2,7 +2,7 @@ h1. Installation Index
 
 h2. General requirements
 
-The most up-to-date instructions can be found in the manual on the "homepage":http://www.getontracks.org" You can run Tracks on your own (local) computer (MacOS X, Windows and Linux are all supported), or on your web host's server, in which case you will have access to Tracks from any internet connected computer. 
+The most up-to-date instructions can be found in the manual on the "homepage":http://www.getontracks.org. You can run Tracks on your own (local) computer (MacOS X, Windows and Linux are all supported), or on your web host's server, in which case you will have access to Tracks from any internet connected computer. 
 
 h2. Specific instructions for various platforms:
 
