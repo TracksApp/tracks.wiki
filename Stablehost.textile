@@ -1,0 +1,12 @@
+h1. Stablehost
+
+I used the outline for installing to Bluehost to get my Stablehost installation working.  The steps are the same with one change near the end.
+
+Here is what I did: (need to have SSH access)
+
+0) login to shell
+1) $ cd ~
+2) $ wget http://bsag.bingodisk.com/public/files/tracks-1.7.zip
+3) $ unzip tracks-1.7.zip
+4) $ mv tracks-1.7 tracks
+5) Follow the installation procedure from (http://www.getontracks.org/doc/chapter/2-installation.html).  Don't start the server (script/server -e production
