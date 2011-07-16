@@ -7,7 +7,7 @@ The most up-to-date instructions can be found in the manual on the "homepage":ht
 h2. Specific instructions for various platforms:
 
 * [[MacOS X]]
-* [[Windows]] (or install on a USB stick using [[this guide|/files/TracksWindowsUSBInstall.pdf]])
+* [[Windows]] (or install on a USB stick using [[this guide|files/TracksWindowsUSBInstall.pdf]])
 * [[Windows 7 64 bit]] 
 * [[Linux Debian]]
 * [[Linux Ubuntu]]
