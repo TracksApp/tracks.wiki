@@ -1,0 +1,13 @@
+h1. Tracks hosting
+
+Ready made installations of Tracks provided by users: you just need to sign up for an account.
+
+Please note that these are provided by users as a service, and they have no other connection to the Tracks project. If you have problems using these services, please contact the provider, not bsag.
+
+| Page | Information | Signup |
+| "GTD Tracks":http://gtdtracks.com/front | GTDTracks.com provides importing from existing Tracks installations, daily backups and personalized service. | No longer accepting new users. |
+| "tracks tra.in":http://tracks.tra.in | tracks tra.in is a hosted version of Tracks offered free by tra.in to help you manage your time! | |
+| "GTDify":http://www.gtdify.com/ | free hosted service for using Tracks web-based application. | |
+| "acr-tracks.de":http://www.acr-tracks/ | free hosted installation of Tracks. Page is in german only, application is in english. | "here":http://www.acr-tracks.de/tracks/signup |
+| "Standing Cloud":http://www.standingcloud.com/network/tracks |Top quality cloud hosting for Tracks and over 70 other leading apps, for less | "here":https://www.standingcloud.com/console/s/login |
+| "tracks.smajn.net":http://tracks.smajn.net/ | free hosted installation of Tracks 2.0 | "here":http://tracks.smajn.net/signup |
