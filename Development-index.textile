@@ -4,6 +4,7 @@ h1. Development Index
 * [[How to Contribute]]
 * [[Testing]]
 * [[Upgrading jQuery]]
+* [[Upgrading Rails]]
 * [[Translating Tracks]]
 * [[Releasing Tracks]]
 * [[Updating the manual]]
