@@ -18,7 +18,6 @@ Find out more:
 * Using a web-hosted install: [[Tracks Hosting]]
 * [[Known Issues]]
 * [[Development Index]]
-* [[Recommended Web Hosts]]
 * [[Integration]]
 * [[Contributors]]
 * [[Users Manual]] (especially written for non-Programmers)
