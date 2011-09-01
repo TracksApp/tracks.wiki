@@ -1,5 +1,3 @@
-h2. Basics
-
 The development environment is similar to the production environment. You might want to choose to use different database connections when you test new code. For this use the _development_ section in `config/database.yml`.
 
 h2. Setting up an Development Environment on Ubuntu 11.04
