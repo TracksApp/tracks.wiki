@@ -1,10 +1,19 @@
 h1. Installation Index
 
-h2. General requirements
+h2. General information
 
-The most up-to-date instructions can be found in the manual on the "homepage":http://www.getontracks.org. You can run Tracks on your own (local) computer (MacOS X, Windows and Linux are all supported), or on your web host's server, in which case you will have access to Tracks from any internet connected computer. 
+Installing tracks from source code is complicated. Easy solutions are:
+* If you want to host the system on your local machine or your own, the try a ready-made stack like one from "bitnami":http://bitnami.org/stacks.
+* If you want to use hosted service, then look at the list of free and commercial tracks hosts below.
 
-h2. Specific instructions for various platforms:
+
+h2. Installing the system from source code:
+
+Recently updated install instructions:
+
+* [[Ubuntu 11.04 minimal setup]]
+
+Past install instructions
 
 * [[MacOS X]]
 * [[Windows]] (or install on a USB stick using [[this guide|files/TracksWindowsUSBInstall.pdf]])
