@@ -14,7 +14,7 @@ Using the GTD method as a model, there are three main components to Tracks: Next
 
 Find out more:
 
-* [[Installation]]
+* [[Installation Index]]
 * [[Known Issues]]
 * [[Development Index]]
 * [[Tracks Hosting]]
