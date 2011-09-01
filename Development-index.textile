@@ -8,6 +8,7 @@ h1. Development Index
 * [[Translating Tracks]]
 * [[Releasing Tracks]]
 * [[Updating the manual]]
+* [[Setting up a Development environment]]
 * [[Setting up development environment on Ubuntu Hardy]]
 
 h2. Development Ideas
