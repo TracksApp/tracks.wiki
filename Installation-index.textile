@@ -42,3 +42,11 @@ Installing Tracks on a webhost's server
 * [[Mavenhosting service - CentOS and cPanel]]
 
 for reference you can find a copy of the [[Database schema]] from 1.8devel. You may need to migrate it to the latest version though.
+
+h2. Recommended web hosts
+
+Here are some web hosts recommended by users which allow you to install Tracks and therefore use it from any internet-connected computer:
+
+* <a href="http://joyent.com">Joyent</a>: Where bsag hosts the Tracks project, her blog and her own private version of Tracks. They have all you need to install Rails applications, and great technical support.
+* <a href="http://www.slicehost.com">Slicehost</a>: Built for developers. We offer 256/512/1024 Xen VPS Slices with choice of OS (Ubuntu, CentOS, Gentoo). The 256 is perfect for hosting Tracks and we're big fans. Full root access - run Apache, Lighttpd, Mongrel, Webrick - your choice. Please contact us or pop into the chatroom with any questions.
+* <a href="http://site5.com">Site5</a>: Installed and works without any problem.
