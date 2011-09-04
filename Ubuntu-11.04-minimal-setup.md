@@ -26,10 +26,19 @@ Tracks needs a set of ruby gems. The Gemfile specifies them. There are problems 
 
 `gem "ZenTest", "=4.6.0"`
 
-For hoe, you can fix it by uncommenting it. The test suite will not work though. Install the remaining gems by calling bundle:
+For hoe, you can fix it by uncommenting it. The test suite will not work though. 
+
+Install the remaining gems by calling bundle:
 
     export PATH=/var/lib/gems/1.8/bin:$PATH
     bundle install
+
+**Note:** If you're installing behind Apache, any gems specified in the Gemfile as coming from git will NOT be recognized by Passenger and you will get an exception that it has not been downloaded. The workaround for this Passenger bug is the following:
+
+    bundle pack
+    bundle install --path vendor/cache
+
+More details can be found in [this forum post](http://www.getontracks.org/forums/viewthread/2220/).
 
 ## Setting up the Database
 
