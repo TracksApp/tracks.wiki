@@ -16,6 +16,7 @@ Find out more:
 
 * Installation from source code: [[Installation Index]]
 * Using a web-hosted install: [[Tracks Hosting]]
+* [[Keyboard Shortcuts]]
 * [[Known Issues]]
 * [[Development Index]]
 * [[Integration]]
