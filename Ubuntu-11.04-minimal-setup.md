@@ -62,6 +62,7 @@ The minimal install uses sqlite3. This eliminates the need for installing and ru
     selenium:
       <<: *TEST
 
+Create your `config/site.yml` file from the template `config/site.yml.tmpl`.
 
 ## Initialize the Database
 
