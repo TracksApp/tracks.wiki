@@ -1,6 +1,7 @@
 * [[Installation Index]]
 * [[Help-&-Support]]
 * [[Keyboard Shortcuts]]
+* [[Tips and Tricks]]
 * [[Known Issues]]
 * [[Development Index]]
 * [[Tracks Hosting]]
