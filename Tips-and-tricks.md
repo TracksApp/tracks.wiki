@@ -24,7 +24,7 @@ You will often type things quickly and then the autocomplete will be unable to k
 
 ## Application-like feeling in Google Chrome
 
-To get an application-like feeling with tracks, start it in Google Chrome with --aps= like
+To get an application-like feeling with tracks, start it in Google Chrome with --app= like
 
     google-chrome --app=http://localhost:3000
 
