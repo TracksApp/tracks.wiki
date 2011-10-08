@@ -2,23 +2,23 @@
 
 The following people are involved with Tracks in some way, by contributing to the code or design:
 
-* "bsag":http://www.rousette.org.uk/projects (original developer)
-* "Nicholas Lee":http://stateless.geek.nz/
+* [bsag](http://www.rousette.org.uk/projects) (original developer)
+* [Nicholas Lee](http://stateless.geek.nz/)
 * Lolindrath
 * Jim Ray
-* "Luke Melia":http://www.lukemelia.com/
+* [Luke Melia](http://www.lukemelia.com/)
 * Arnaud Limbourg
 * Timothy Martens (design and UI)
-* "John Leonard":http://www.jjleonard.co.uk (great installation video tutorials for XP)
+* [John Leonard](http://www.jjleonard.co.uk) (great installation video tutorials for XP)
 * Jim Strupp
 * Eric Lesh
 * Damien Cirotteau
-* "Reinier Balt":http://www.balt.nu/lrbalt
+* [Reinier Balt](http://www.balt.nu/lrbalt)
 * Jacqui Maher
 * James Kebinger
 * Jeffrey Gipson
-* "Eric Allen":http://eric.svallens.com/
-* "Walter Cruz":http://waltercruz.com
+* [Eric Allen](http://eric.svallens.com/)
+* [Walter Cruz](http://waltercruz.com)
 * Jakub A.Tesinsky
 * Hans de Graaff
 * Piotr Jakubowski
