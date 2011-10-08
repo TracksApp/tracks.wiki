@@ -28,4 +28,8 @@ To get an application-like feeling with tracks, start it in Google Chrome with -
 
     google-chrome --app=http://localhost:3000
 
-   
+## Keyboard-driven project selection
+
+In Google Chrome, you can quickly access a project through the following key combo. Depending on your operating system, your access keys might start differently than _Alt_, but I'm sure you get the idea.
+
+    Alt-P Ctrl-F <search string> Esc Return
