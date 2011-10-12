@@ -33,3 +33,8 @@ To get an application-like feeling with tracks, start it in Google Chrome with -
 In Google Chrome, you can quickly access a project through the following key combo. Depending on your operating system, your access keys might start differently than _Alt_, but I'm sure you get the idea.
 
     Alt-P Ctrl-F <search string> Esc Return
+
+
+## Retrieve your task list through a Jabber-compatible client
+
+Add tracks.bot@gmail.com as a contact and use the gtd command to set your feed URL.  Once its set up, you can retrieve your task list by simply typing gtd without a URL.
