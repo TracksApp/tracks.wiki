@@ -9,6 +9,7 @@ h1. Development Index
 * [[Releasing Tracks]]
 * [[Updating the manual]]
 * [[Setting up a development environment]]
+* "API Documentation":http://rubydoc.info/github/TracksApp/tracks
 
 h2. Development Ideas
 
