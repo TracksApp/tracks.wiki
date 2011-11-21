@@ -41,6 +41,7 @@ Add tracks.bot@gmail.com as a contact and use the gtd command to set your feed U
 
 ## Things to do with tags
 
-People use tags in the following ways:
+Tracks users apply tags in the following ways: (add your own)
+
 * Add people's names to tasks so when you see them you can easily see what tasks depend on them by clicking on the tag. This is a mix of a context and a quick search thingy.
 * Add approximate activity durations as tags. Short for less than 5min, medium for 20-30min block, and long for a 1 hour undisturbed bock.
