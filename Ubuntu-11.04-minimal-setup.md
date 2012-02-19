@@ -28,6 +28,8 @@ Tracks needs a set of ruby gems. The Gemfile specifies them. There are problems 
 
 For hoe, you can fix it by uncommenting it. The test suite will not work though. 
 
+You need to specify whether you use sqlite or mysql as the database backend for Tracks. Thus, edit the Gemfile and uncomment either `gem "sqlite3"` or `gem "mysql"`.
+
 Install the remaining gems by calling bundle:
 
     export PATH=/var/lib/gems/1.8/bin:$PATH
