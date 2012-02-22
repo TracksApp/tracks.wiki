@@ -23,7 +23,7 @@ Comment out zentest and hoe in the Gemfile and then get some additional ruby gem
     sudo gem install bundler
     sudo /var/lib/gems/1.8/bin/bundle install
 
-You need to specify whether you use sqlite or mysql as the database backend for Tracks. Thus, edit the Gemfile and uncomment either `gem "sqlite3"` or `gem "mysql"`.
+If you need only either mysql or sqlite for Tracks, then you will have to edit the Gemfile and comment out either `gem "sqlite3"` or `gem "mysql"`.
 
 Create your config/database.yml file. It should look similar to the following. **Note:** make sure that the www-data user can read the sqlite database file. You might want to choose better paths for your database.
 
