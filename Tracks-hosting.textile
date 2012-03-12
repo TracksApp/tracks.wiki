@@ -6,7 +6,6 @@ Please note that these are provided by users as a service, and they have no othe
 
 | Page | Information | Signup |
 | "tracks tra.in":http://tracks.tra.in | tracks tra.in is a hosted version of Tracks offered free by tra.in to help you manage your time! | |
-| "GTDify":http://www.gtdify.com/ | free hosted service for using Tracks web-based application. | |
 | "Standing Cloud":http://www.standingcloud.com/network/tracks |Top quality cloud hosting for Tracks and over 70 other leading apps, for less | "here":https://www.standingcloud.com/console/s/login |
 | "tracks.smajn.net":http://tracks.smajn.net/ | free hosted installation of Tracks 2.0 | "here":http://tracks.smajn.net/signup |
 
@@ -16,3 +15,4 @@ Former and now defunct hosting includes:
 | Page | Information | Signup |
 | "GTD Tracks":http://gtdtracks.com/front | GTDTracks.com provides importing from existing Tracks installations, daily backups and personalized service. | No longer accepting new users. |
 | "acr-tracks.de":http://www.acr-tracks.de/ | free hosted installation of Tracks. Page is in german only, application is in english. | "here":http://www.acr-tracks.de/tracks/signup |
+| "GTDify":http://www.gtdify.com/ | free hosted service for using Tracks web-based application. | It will be closed at 24th March 2012 |
