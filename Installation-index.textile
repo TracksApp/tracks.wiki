@@ -12,6 +12,7 @@ h2. Installing the system from source code:
 
 Recently updated install instructions:
 
+* [[Debian 6.0 minimal setup]]
 * [[Ubuntu 11.04 minimal setup]] with Tracks 2.0 (or git sources)
 * [[Ubuntu 11.04 with lighttpd]] and SSL for Tracks 2.0 (or git sources)
 
