@@ -64,4 +64,4 @@ Add the following line at the bottom, then save (Ctrl+x) and exit:
 
 When installed with the built-in web server, tracks provides access only through http. No https means that it is only suitable for a home network, because passwords are sent in clear text. 
 
-If you intend to use tracks with an Android client Shuffle, Shuffle does not support https anyway (as of March 2012). Syncing Shuffle only when you're home should be sufficient.
+If you intend to use tracks with an Android client Shuffle, Shuffle [does not support https](http://code.google.com/p/android-shuffle/wiki/OnlineHelp#Synchronizing_with_Tracks) anyway (as of v.1.7.3, March 2012). Syncing Shuffle only when you're home should be sufficient.
