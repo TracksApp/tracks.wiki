@@ -1,4 +1,3 @@
-
 This page contains a collection of tips and tricks to speed up your work with Tracks and to structure your work with Tracks.
 
 # Speeding things up
@@ -57,3 +56,9 @@ Tracks users apply tags in the following ways: (add your own)
 * Add approximate activity durations as tags: 
     * Short for less than 5min, medium for 20-30min block, and long for a 1 hour undisturbed bock.
     * 10 for 10min, 20 for 20min, 30 for 30min, ...
+
+# Tracks Quirks
+
+### Can't get your links to work in the notes page
+
+Tracks currently filters the notes field and has two exceptions. If your href link uses a regular http, a message, or an onenote identifier, then Tracks will show the link. Otherwise, Tracks will just convert it into text in the notes field.
