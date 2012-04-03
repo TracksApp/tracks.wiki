@@ -31,6 +31,8 @@ If it completes successfully 0 failures, you're good to go!
 
 h2. Running the RSpec test suite
 
+NOTE: rspec tests are not actively maintained. 
+
 To run the Rspec tests run
 
 <pre>
