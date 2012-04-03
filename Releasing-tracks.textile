@@ -16,18 +16,18 @@ Assuming
 ** /README
 ** /doc/CHANGELOG
 ** README_DEVELOPERS
-* Manual was updated on branch gh-pages
+* Manual was updated 
 * default databases are current, i.e. migrated and VACUUMed by
 <pre>
-sqlite db/tracks-20-blank.db
-vi config/database.yml --&gt; change development db to sqlite db/tracks-20-blank.db
+sqlite db/tracks-20-blank.sqlite3.db
+vi config/database.yml --&gt; change development db to sqlite db/tracks-20-blank.sqlite3.db
 rake db:migrate
-sqlite3 db/tracks-20-blank.db
+sqlite3 db/tracks-20-blank.sqlite3.db
 vacuum;
 .exit
 </pre>
 
-repeat for tracks-20-example.db and tracks-20-test.db
+repeat for tracks-20-example.sqlite3.db and tracks-20-test.sqlite3.db
 
 * update version numbers and check copyright dates in
 ** README
