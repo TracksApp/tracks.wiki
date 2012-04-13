@@ -1,4 +1,4 @@
-# Installing Tracks 2.0 on Ubuntu 11.04
+# Installing Tracks 2.0 on Ubuntu 12.04 (with rvm)
 
 This is a guide to get a minimal version of tracks running on Ubuntu 11.04 (natty). This requires no apache, no lighttp, and no mongrel setup. Hence, the setup also will not scale, if you intend to support multiple users.
 
