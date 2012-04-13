@@ -15,6 +15,7 @@ Recently updated install instructions:
 * [[Debian 6.0 minimal setup]]
 * [[Ubuntu 11.04 minimal setup]] with Tracks 2.0 (or git sources)
 * [[Ubuntu 11.04 with lighttpd]] and SSL for Tracks 2.0 (or git sources)
+* [[Installing Tracks 2.0 on Ubuntu 12.04 (rvm)]]
 
 Past install instructions
 
