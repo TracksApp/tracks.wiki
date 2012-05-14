@@ -15,5 +15,4 @@ Former and now defunct hosting includes:
 
 | Page | Information | Signup |
 | "GTD Tracks":http://gtdtracks.com/front | GTDTracks.com provides importing from existing Tracks installations, daily backups and personalized service. | No longer accepting new users. |
-| "acr-tracks.de":http://www.acr-tracks.de/ | free hosted installation of Tracks. Page is in german only, application is in english. | "here":http://www.acr-tracks.de/tracks/signup |
 | "GTDify":http://www.gtdify.com/ | free hosted service for using Tracks web-based application. | It will be closed at 24th March 2012 |
