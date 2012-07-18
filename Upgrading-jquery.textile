@@ -1,4 +1,4 @@
-h1. Upgrading jQuery
+h1. Upgrading jQuery for tracks <= 2.1
 
 Upgrading jQuery is done by hand and involves the following steps:
 
