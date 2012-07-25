@@ -47,6 +47,10 @@ Try to start the service:
 
     script/server -e production
 
+With rails 3.2.6:
+
+    rails server
+
 If it's going well then head your browser to debian_host:3000 and check the webpage.
 
 ## Setting Tracks to Start Automatically
