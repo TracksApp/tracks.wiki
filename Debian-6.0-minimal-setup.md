@@ -16,8 +16,8 @@ Edit **Gemfile** to make the following changes on the corresponding lines:
 
 >\# gem "mysql"  
 \# gem "hoe"  
-gem "ZenTest", "=4.6.0"
-gem 'factory_girl', '~> 2.6'
+gem "ZenTest", "=4.6.0"  
+gem 'factory_girl', '~> 2.6'  
 
 Continue as root in /opt/tracks:
 
