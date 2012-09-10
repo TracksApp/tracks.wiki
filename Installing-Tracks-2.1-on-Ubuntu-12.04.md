@@ -81,7 +81,7 @@ The easiest way for running tracks is using Ruby's server. This eliminates the n
 
     ./script/server -e production
 
-Your system should now be up and running. Try to access the website: http://example.com:3000
+Your system should now be up and running. Try to access the website: 
 
 ### Running Tracks behind Apache
 
@@ -91,4 +91,10 @@ Your system should now be up and running. Try to access the website: http://exam
 
 #### Configure Apache
 
-Configure Apache and Passenger to run your Tracks site. This is beyond the scope of this document, but you can find some great documentation in the [Passenger users guide](www.modrails.com/documentation/Users guide Apache.html).
+Configure Apache to use Passenger to run your Tracks site. This is beyond the scope of this document, but you can find some great documentation in the [Passenger users guide](www.modrails.com/documentation/Users guide Apache.html).
+
+## Start using Tracks!
+
+Tracks should should now be online, either at http://example.com:3000 (if you are running Ruby's server) or at whatever address you told Apache to use.
+
+Load it up and get started!
