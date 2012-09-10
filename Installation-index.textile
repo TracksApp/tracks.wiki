@@ -17,6 +17,7 @@ Recently updated install instructions:
 * [[Ubuntu 11.04 minimal setup]] with Tracks 2.0 (or git sources)
 * [[Ubuntu 11.04 with lighttpd]] and SSL for Tracks 2.0 (or git sources)
 * [[Installing Tracks 2.0 on Ubuntu 12.04 (rvm)]]
+* [[Installing Tracks 2.1 on Ubuntu 12.04]]
 
 Past install instructions
 
