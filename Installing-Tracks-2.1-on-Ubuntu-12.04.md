@@ -1,0 +1,94 @@
+# Installing Tracks 2.0 on Ubuntu 12.04 (with rvm)
+
+This is a guide to get a minimal version of tracks running on Ubuntu 12.04 (precise).
+
+## Setup
+
+You will need a few packages before installing Tracks.
+
+    sudo apt-get install rubygems build-essential libssl-dev libxml2-dev libxslt-dev libsqlite3-dev libmysqld-dev
+    sudo rvm package install openssl
+
+## Getting Ruby on Rails
+
+Install ruby 1.8.7 with rvm:
+
+    sudo rvm install ruby-1.8.7 --with-openssl-dir=/usr/share/ruby-rvm/usr
+
+## Getting the Source Code
+
+We now get the latest source code for Tracks and switch to the 2.1 branch. Navigate to the directory that you want to install Tracks in and do the following:
+
+    git clone https://github.com/TracksApp/tracks.git
+    sudo chown -R www-data:www-data tracks
+    cd tracks
+    git checkout 2.1_branch
+
+## Getting the bundle gems
+
+### Using the right version on ZenTest
+
+Update the Gemfile to use version 4.6.0 of ZenTest:
+
+    gem "ZenTest", "=4.6.0"
+
+### Only using the database you need
+
+You can use MySQL or SQLite for the Tracks database. If you only plan to use one of these, edit the Gemfile and comment out the one you don't want. For example, if you do not want to use SQLite, comment out the line requiring it like this.
+
+    # gem "sqlite3"
+
+### Install
+
+#### Install for use with Ruby's server
+
+Install the remaining gems by calling bundle:
+
+    sudo bundle install
+
+#### Install for use behind Apache
+
+If you are planning to run Tracks under Apache with the Passenger module, keep in mind that Passenger will not recognize gems specified in the Gemfile as coming from Git. The workaround is to do the following instead:
+
+    sudo bundle pack
+    sudo bundle install --path vendor/cache
+
+More details can be found in [this forum post](http://www.getontracks.org/forums/viewthread/2220/).
+
+## Setting up the Database
+
+    sudo cp config/database.yml.tmpl config/database.yml
+    sudoedit config/database.yml
+
+Edit `database.yml` based on the type of database you plan to use. The minimal install uses SQLite 3 (this eliminates the need for installing and running MySQL) but you can easily use MySQL by editing `database.yml` accordingly.
+
+## Configure site
+
+    sudo cp config/site.yml.tmlp config/site.yml
+    sudoedit config/site.yml
+
+## Initialize the Database
+
+After creating the database, you need to initialize the database for the production system. You can also initialize it for the development system, however, for practical use, the production system is sufficient:
+
+    sudo bundle exec rake db:migrate RAILS_ENV=production
+
+## Running Tracks
+
+### Running Tracks with Ruby's server
+
+The easiest way for running tracks is using Ruby's server. This eliminates the need for configuring Apache, Mongrel, etc. Hence, the setup also will not scale, if you intend to support multiple users. Just run the server with:
+
+    ./script/server -e production
+
+Your system should now be up and running. Try to access the website: http://example.com:3000
+
+### Running Tracks behind Apache
+
+#### Install Passenger
+
+    sudo apt-get install libapache2-mod-passenger
+
+#### Configure Apache
+
+Configure Apache and Passenger to run your Tracks site. This is beyond the scope of this document, but you can find some great documentation in the [Passenger users guide](www.modrails.com/documentation/Users guide Apache.html).
