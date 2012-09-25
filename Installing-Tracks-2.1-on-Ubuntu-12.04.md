@@ -91,7 +91,7 @@ Your system should now be up and running. Try to access the website:
 
 #### Configure Apache
 
-Configure Apache to use Passenger to run your Tracks site. This is beyond the scope of this document, but you can find some great documentation in the [Passenger users guide](www.modrails.com/documentation/Users guide Apache.html).
+Configure Apache to use Passenger to run your Tracks site. This is beyond the scope of this document, but you can find some great documentation in the [Passenger users guide](http://www.modrails.com/documentation/Users guide Apache.html).
 
 ## Start using Tracks!
 
