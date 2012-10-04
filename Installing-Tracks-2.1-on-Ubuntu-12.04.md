@@ -15,6 +15,10 @@ Install ruby 1.8.7 with rvm:
 
     sudo rvm install ruby-1.8.7 --with-openssl-dir=/usr/share/ruby-rvm/usr
 
+## Install Required Ruby Gems
+
+    sudo gem install rdoc bundle
+
 ## Getting the Source Code
 
 We now get the latest source code for Tracks and switch to the 2.1 branch. Navigate to the directory that you want to install Tracks in and do the following:
