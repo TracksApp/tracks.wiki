@@ -20,9 +20,9 @@ Install ruby 1.8.7 with rvm:
 We now get the latest source code for Tracks and switch to the 2.1 branch. Navigate to the directory that you want to install Tracks in and do the following:
 
     git clone https://github.com/TracksApp/tracks.git
-    sudo chown -R www-data:www-data tracks
     cd tracks
     git checkout 2.1_branch
+    sudo chown -R www-data:www-data tracks
 
 ## Getting the bundle gems
 
