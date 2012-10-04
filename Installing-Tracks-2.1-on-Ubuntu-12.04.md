@@ -98,6 +98,15 @@ Your system should now be up and running. Try to access the website:
 
 Configure Apache to use Passenger to run your Tracks site. This is beyond the scope of this document, but you can find some great documentation in the [Passenger users guide](http://www.modrails.com/documentation/Users guide Apache.html).
 
+##### Sample Configuration
+
+A sample virtual host using libapache2-mod-passenger. Passenger will auto-detect the rails app.
+
+    <VirtualHost *:80>
+        ServerName tracks.local
+        DocumentRoot {PATH_TO_RAILS_APP}/tracks/public
+    </VirtualHost>
+
 ## Start using Tracks!
 
 Tracks should should now be online, either at http://example.com:3000 (if you are running Ruby's server) or at whatever address you told Apache to use.
