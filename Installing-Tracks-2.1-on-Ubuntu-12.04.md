@@ -69,7 +69,7 @@ Edit `database.yml` based on the type of database you plan to use. The minimal i
 
 ## Configure site
 
-    sudo cp config/site.yml.tmlp config/site.yml
+    sudo cp config/site.yml.tmpl config/site.yml
     sudoedit config/site.yml
 
 ## Initialize the Database
