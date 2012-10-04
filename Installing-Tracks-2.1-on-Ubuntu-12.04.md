@@ -104,7 +104,7 @@ A sample virtual host using libapache2-mod-passenger. Passenger will auto-detect
 
     <VirtualHost *:80>
         ServerName tracks.local
-        DocumentRoot {PATH_TO_RAILS_APP}/tracks/public
+        DocumentRoot {PATH_TO_RAILS_APP}/public
     </VirtualHost>
 
 ## Start using Tracks!
