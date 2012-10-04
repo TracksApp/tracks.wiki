@@ -22,6 +22,7 @@ We now get the latest source code for Tracks and switch to the 2.1 branch. Navig
     git clone https://github.com/TracksApp/tracks.git
     cd tracks
     git checkout 2.1_branch
+    cd ../
     sudo chown -R www-data:www-data tracks
 
 ## Getting the bundle gems
