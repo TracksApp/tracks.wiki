@@ -4,7 +4,7 @@ Ready made installations of Tracks provided by users: you just need to sign up f
 
 Please note that these are provided by users as a service, and they have no other connection to the Tracks project. If you have problems using these services, please contact the provider, not bsag.
 
-| Page | Information | Tracks Version | Signup |
+|_. Page |_. Information |_. Tracks Version |_. Signup |
 | "tracks tra.in":http://tracks.tra.in | tracks tra.in is a hosted version of Tracks offered free by tra.in to help you manage your time! | 1.7.2 | |
 | "BitNami Cloud Hosting":http://bitnami.org/cloud | Deploy Tracks and more open source applications on top of the Amazon Cloud easily | | "here":http://bitnami.org/cloud/signup |
 | "Standing Cloud":http://www.standingcloud.com/network/tracks |Top quality cloud hosting for Tracks and over 70 other leading apps, for less | | "here":https://www.standingcloud.com/console/s/login |
@@ -13,5 +13,5 @@ Please note that these are provided by users as a service, and they have no othe
 Former and now defunct hosting includes:
 
 
-| Page | Information | Signup |
+|_. Page |_. Information |_. Signup |
 | "GTD Tracks":http://gtdtracks.com/front | GTDTracks.com provides importing from existing Tracks installations, daily backups and personalized service. | No longer accepting new users. |
