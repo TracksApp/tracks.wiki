@@ -7,8 +7,7 @@ Here are some instructions to set it up on Google (other calendars will have dif
 Add these lines:
 <pre><code>User-Agent: Googlebot
 Allow: /calendar.ics?
-Disallow: /
-</code></pre>
+Disallow: /</code></pre>
 Above the line "User-Agent: Googlebot".
 2. Now that you have given access to the bot, you are ready to add it to your calendar. Visit your tracks calendar page by using the menu View >> Calendar or type in the URL directly (for example: http://your.tracks.domain/calendar)
 3. On this page, you will find a listing of your todos grouped chronologically. On the right side of the page, you will find an orange iCal icon that links to your calendar feed. Copy this link (if you have a two button mouse, usually you will find a "copy link" option on a right click. Other systems may vary. :)
