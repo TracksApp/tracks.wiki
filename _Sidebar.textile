@@ -5,7 +5,7 @@
 * [[Known Issues]]
 * [[Development Index]]
 * [[Tracks Hosting]]
-* [[Integration]]
+* [[Calendar Integration]]
 * [[Contributors]]
 * [[Users Manual]]
 
