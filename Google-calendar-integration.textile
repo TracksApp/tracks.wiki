@@ -3,6 +3,7 @@ h1. Google Calendar integration
 If you use Google Calendar or another calendar service that supports subscribing to remote calendars, you can set it up so that your todos with due dates show up on your calendar.
 
 Here are some instructions to set it up on Google (other calendars will have different steps):
+
 1. First, Google's calendar uses their googlebot web crawler to fetch your data. The default robots.txt file that comes with Tracks blocks all bots. So, even though you have told it to come get it, the googlebot will respect the robot.txt rules and will not fetch you calendar unless you make a change to your Tracks installation. To make the change, open your preferred text editor on the server where your Tracks is hosted and edit the robots.txt file. From your Tracks root, it is public/robots.txt 
 Add these lines:
 <pre><code>User-Agent: Googlebot
