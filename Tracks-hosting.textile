@@ -9,9 +9,3 @@ Please note that these are provided by users as a service, and they have no othe
 | "BitNami Cloud Hosting":http://bitnami.org/cloud | Deploy Tracks and more open source applications on top of the Amazon Cloud easily | | "here":http://bitnami.org/cloud/signup |
 | "Standing Cloud":http://www.standingcloud.com/network/tracks |Top quality cloud hosting for Tracks and over 70 other leading apps, for less | | "here":https://www.standingcloud.com/console/s/login |
 | "tracks.smajn.net":http://tracks.smajn.net/ | free hosted installation of Tracks 2.0 | 2.0 | "here":http://tracks.smajn.net/signup |
-
-Former and now defunct hosting includes:
-
-
-|_. Page |_. Information |_. Signup |
-| "GTD Tracks":http://gtdtracks.com/front | GTDTracks.com provides importing from existing Tracks installations, daily backups and personalized service. | No longer accepting new users. |
