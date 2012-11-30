@@ -1,5 +1,9 @@
 The development environment is similar to the production environment. You might want to choose to use different database connections when you test new code. For this use the _development_ section in `config/database.yml`.
 
+h2. Asset pipeline
+
+Assets that were compiled for the production environment with <code>rake assets:precompile</code> will cause conflicts in the development environment. They can be removed by running <code>rake assets:clean</code>.
+
 h2. Setting up an Development Environment on Ubuntu 11.04
 
 First follow the steps to setup a minimal installation on Ubuntu: [[Ubuntu 11.04 minimal setup]]. Afterwards you can then install debugging support and start the server in debugging mode.
