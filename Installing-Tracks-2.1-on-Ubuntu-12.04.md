@@ -51,6 +51,8 @@ Install the remaining gems by calling bundle:
 
     sudo bundle install
 
+This might take a long time!
+
 #### Install for use behind Apache
 
 If you are planning to run Tracks under Apache with the Passenger module, keep in mind that Passenger will not recognize gems specified in the Gemfile as coming from Git. The workaround is to do the following instead:
