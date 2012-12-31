@@ -6,9 +6,7 @@ Assets that were compiled for the production environment with <code>rake assets:
 
 h2. Setting up an Development Environment on Ubuntu 11.04
 
-First follow the steps to setup a minimal installation on Ubuntu: [[Ubuntu 11.04 minimal setup]]. Afterwards you can then install debugging support and start the server in debugging mode.
-
-h2. Debugging
+First follow the steps to setup a minimal installation on Ubuntu: [[Ubuntu 11.04 minimal setup]]. Afterwards you can then install debugging support and start the server in debugging mode:
 
 Install debugger support with:
 
