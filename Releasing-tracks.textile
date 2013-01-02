@@ -33,6 +33,10 @@ repeat for tracks-example.sqlite3.db and tracks-test.sqlite3.db
 ** README
 ** /doc/CHANGELOG
 ** /config/initializers/tracks.rb and comment out the git date
+* push new branch to upstream
+<pre>
+git push -u origin 2.0_branch
+</pre>
 * create release tag
 <pre>
 git tag v2.0RC2
