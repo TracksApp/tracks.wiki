@@ -7,7 +7,7 @@ h2. Major release
 Create maintenance branch for release. For example for release 2.0
 
 <pre>
-git checkout -b -r 2.0_branch
+git checkout -b 2.0_branch
 </pre> 
 
 Assuming
@@ -15,24 +15,24 @@ Assuming
 * Documentation was updated in master
 ** /README
 ** /doc/CHANGELOG
-** README_DEVELOPERS
+** /doc/README_DEVELOPERS
 * Manual was updated 
 * default databases are current, i.e. migrated and VACUUMed by
 <pre>
-sqlite db/tracks-20-blank.sqlite3.db
-vi config/database.yml --&gt; change development db to sqlite db/tracks-20-blank.sqlite3.db
+sqlite db/tracks-blank.sqlite3.db
+vi config/database.yml --&gt; change development db to sqlite db/tracks-blank.sqlite3.db
 rake db:migrate
-sqlite3 db/tracks-20-blank.sqlite3.db
+sqlite3 db/tracks-blank.sqlite3.db
 vacuum;
 .exit
 </pre>
 
-repeat for tracks-20-example.sqlite3.db and tracks-20-test.sqlite3.db
+repeat for tracks-example.sqlite3.db and tracks-test.sqlite3.db
 
 * update version numbers and check copyright dates in
 ** README
 ** /doc/CHANGELOG
-** /config/environment.rb and comment out the git date
+** /config/initializers/tracks.rb and comment out the git date
 * create release tag
 <pre>
 git tag v2.0RC2
