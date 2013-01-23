@@ -6,8 +6,8 @@ This is a guide to get a minimal version of tracks running on Ubuntu 12.04 (prec
 
 You will need a few packages before installing Tracks.
 
-    sudo apt-get install rubygems build-essential libssl-dev libxml2-dev libxslt-dev libsqlite3-dev libmysqld-dev
-    sudo rvm pkg install openssl
+    sudo apt-get install rubygems build-essential libssl-dev libxml2-dev libxslt-dev libsqlite3-dev libmysqld-dev ruby-rvm
+    sudo rvm package install openssl
 *Note: debian users will need to omit pkg from the last command above
 
 ## Getting Ruby on Rails
