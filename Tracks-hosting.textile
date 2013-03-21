@@ -1,4 +1,4 @@
-h1. Tracks hosting
+h1. Hosted Tracks
 
 Ready made installations of Tracks provided by users: you just need to sign up for an account.
 
