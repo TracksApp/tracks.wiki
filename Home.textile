@@ -15,7 +15,7 @@ Using the GTD method as a model, there are three main components to Tracks: Next
 Find out more:
 
 * Installation from source code: [[Installation Index]]
-* Using a web-hosted install: [[Tracks Hosting]]
+* Using a web-hosted install: [[Hosted Tracks]]
 * [[Keyboard Shortcuts]]
 * [[Tips and Tricks]]
 * [[Help-&-Support]]
