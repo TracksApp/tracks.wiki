@@ -32,6 +32,9 @@ Changes
   * Button in menubar to go to project / context
   * keyboard shotcuts to quickly go to a project / context. For example use 'g c' to go to a context. This shows a dialog where you can type the context name with autocomplete functionality
 * Show less information of a todo by default. Clicking the todo expands it and shows more detail and buttons with actions to do with the selected todo.
+* De-emphasize the project and context container on a page. It about the todo 
+
+## Screenshots
 
 The following screenshot shows the homepage with much less stuff going on
 
