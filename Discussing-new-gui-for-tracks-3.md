@@ -38,6 +38,10 @@ Changes
 
 The following screenshot shows the homepage with much less stuff going on
 
+New login screen:
+
+[[images/tracks-login.png]]
+
 Hitting '?' shows help:
 
 The go to button in the menubar (or hitting 'G') shows a dialog containing the lists of the old sidebar:
