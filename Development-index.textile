@@ -14,5 +14,6 @@ h1. Development Index
 
 h2. Development Ideas
 
+* [[Discussing new gui for Tracks 3]]
 * [[Faster user interface and better tablet experience]]
 * [[ActionDependencies]]
