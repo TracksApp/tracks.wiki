@@ -58,6 +58,8 @@ Hitting 'g c' or 'g p' shows a dialog to go to a specific context/project where 
 
 Hitting 'a' or clicking the button in the menubar shows the dialog for adding a (repeating) todo:
 
+The form itself is currently missing, but the dialog should give you an idea...
+
 [[images/tracks-add-action.png]]
 
 The list of todos shows less information. It can be ordered by context or project:
