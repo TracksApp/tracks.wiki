@@ -38,6 +38,8 @@ Changes
 
 The following screenshot shows the homepage with much less stuff going on
 
+[[images/tracks-home.png]]
+
 New login screen:
 
 [[images/tracks-login.png]]
