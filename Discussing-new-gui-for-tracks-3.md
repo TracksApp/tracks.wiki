@@ -62,9 +62,13 @@ The form itself is currently missing, but the dialog should give you an idea...
 
 [[images/tracks-add-action.png]]
 
-The list of todos shows less information. It can be ordered by context or project:
+The list of todos shows less information. It can be grouped by context or project.
 
+Home page grouped by context:
 [[images/tracks-home.png]]
+
+Home page grouped by project:
+[[images/tracks-home-grouped-by-project.png]]
 
 A todo is clickable and will show more information and the action buttons. To reduce load time, the details are rendered on the client on demand:
 
