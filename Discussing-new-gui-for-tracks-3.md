@@ -44,17 +44,31 @@ New login screen:
 
 Hitting '?' shows help:
 
+[[images/tracks-help.png]]
+
 The go to button in the menubar (or hitting 'G') shows a dialog containing the lists of the old sidebar:
+
+[[images/tracks-goto.png]]
 
 Hitting 'g c' or 'g p' shows a dialog to go to a specific context/project where you can use autocomplete to partially type the name of the project or context:
 
+[[images/tracks-go-project.png]]
+
 Hitting 'a' or clicking the button in the menubar shows the dialog for adding a (repeating) todo:
+
+[[images/tracks-add-action.png]]
 
 The list of todos shows less information. It can be ordered by context or project:
 
+[[images/tracks-home.png]]
+
 A todo is clickable and will show more information and the action buttons. To reduce load time, the details are rendered on the client on demand:
 
+[[images/tracks-todo-expanded.png]]
+
 The project, context, tag view are all looking the same and is re-using the same code
+
+[[images/tracks-context-view.png]]
 
 ## Todo
 * introduce drag-and-drop to order todos within context / project on all pages
