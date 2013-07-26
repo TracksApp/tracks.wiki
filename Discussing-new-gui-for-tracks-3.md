@@ -70,7 +70,9 @@ Home page grouped by context:
 Home page grouped by project:
 [[images/tracks-home-grouped-by-project.png]]
 
-A todo is clickable and will show more information and the action buttons. To reduce load time, the details are rendered on the client on demand:
+A todo is clickable and will show more information and the action buttons. You can use 'j' and 'k' to select next / previous todo.
+
+To reduce load time, the details are rendered on the client on demand:
 
 [[images/tracks-todo-expanded.png]]
 
