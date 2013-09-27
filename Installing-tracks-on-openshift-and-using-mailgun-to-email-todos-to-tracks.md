@@ -1,0 +1,1 @@
+Greg Sutcliffe wrote a nice howto on his blog [here.](http://www.emeraldreverie.org/blog/2013/09/25/building-a-todo-system-on-open-foundations/)
