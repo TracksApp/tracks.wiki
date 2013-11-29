@@ -24,6 +24,10 @@ or a more extensive version:
 
 `root@docker# docker run -d -p 8080:3000 -w /var/tracks <IMAGE ID> bundle exec rails server -e production`
 
+Now you should be able to access Tracks on the url:
+
+http://<yourhostaddess>:8080
+
 ## Other useful info
 You can learn more about the image on the Docker Index:
 http://index.docker.io/u/staannoe/getontracks/
