@@ -20,6 +20,7 @@ Recently updated install instructions:
 * [[Installing Tracks 2.1 on Ubuntu 12.04]]
 * [[Installing Tracks from git on Gentoo (ebuild)]]
 * [[Installing Tracks on OpenShift and using Mailgun to email todos to Tracks]]
+* [[Installing Tracks 2.2 from docker index]]
 
 Past install instructions
 
