@@ -37,7 +37,7 @@ Past install instructions
 * [[Apache]]
 * [[OpenSolaris]]
 
-h2. Installing from other than source:
+h2. Installing from other than source code:
 
 * [[Installing Tracks 2.2 from Docker Index]] 
 
