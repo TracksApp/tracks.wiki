@@ -26,7 +26,7 @@ or a more extensive version:
 
 Now you should be able to access Tracks on the url:
 
-http://<yourhostaddess>:8080
+http://\<yourhostaddess\>:8080
 
 ## Other useful info
 You can learn more about the image on the Docker Index:
