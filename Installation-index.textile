@@ -20,7 +20,7 @@ Recently updated install instructions:
 * [[Installing Tracks 2.1 on Ubuntu 12.04]]
 * [[Installing Tracks from git on Gentoo (ebuild)]]
 * [[Installing Tracks on OpenShift and using Mailgun to email todos to Tracks]]
-* [[Installing Tracks 2.2 from Docker Index]]
+
 
 Past install instructions
 
@@ -36,6 +36,10 @@ Past install instructions
 * [[Scientific Linux (RH5 clone)]]
 * [[Apache]]
 * [[OpenSolaris]]
+
+h2. Installing from other than source:
+
+* [[Installing Tracks 2.2 from Docker Index]] 
 
 h2. Specific instructions for webhosters:
 
