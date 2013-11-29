@@ -1,5 +1,3 @@
-# Getting Tracks 2.2.2 running using docker
-
 ## Introduction
 Docker is an open-source project to easily create lightweight, portable, self-sufficient containers from any application. This enables you to get. Docker can be installed easily on any major Linux flavor and run in a virtual machine on other OS.
 
