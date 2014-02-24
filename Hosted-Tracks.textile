@@ -6,4 +6,4 @@ Please note that these are provided by users as a service, and they have no othe
 
 |_. Page |_. Information |_. Tracks Version |_. Signup |
 | "tracks tra.in":http://tracks.tra.in | tracks tra.in is a hosted version of Tracks offered free by tra.in to help you manage your time! | 1.7.2 | "here":http://tracks.tra.in/signup |
-| "tracks.smajn.net":http://tracks.smajn.net/ | free hosted installation of Tracks 2.0 | 2.0 | "here":http://tracks.smajn.net/signup |
+| <del>"tracks.smajn.net":http://tracks.smajn.net/</del> | <del>free hosted installation of Tracks 2.0</del> | <del>2.0</del> | <del>"here":http://tracks.smajn.net/signup</del> |
