@@ -1,5 +1,3 @@
-h1. Hosted Tracks
-
 Ready made installations of Tracks provided by users: you just need to sign up for an account.
 
 Please note that these are provided by users as a service, and they have no other connection to the Tracks project. They may be based on older or modified versions of Tracks. If you have problems using these services, please contact the provider.
