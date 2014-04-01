@@ -1,1 +1,2 @@
-Please see [[Hosted Tracks]]. An alternative is to use [Tracks on Herok platform](Tracks-on-Heroku)
+Please see [[Hosted Tracks]].
+
