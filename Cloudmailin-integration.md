@@ -1,7 +1,7 @@
 # Features
 * Creating tasks directly from emails
 
-# Requirments
+# Requirements
 * Cloudmailin account, either create one at http://cloudmailin.com/ or get it through your hoster, e.g. Heroku
 
 # Installation
