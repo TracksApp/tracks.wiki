@@ -1,4 +1,4 @@
-Testing Tracks is fairly simple. For its tests two different technologies are used:
+Two different technologies are used to test Tracks:
 * [minitest](https://github.com/seattlerb/minitest) for unit, functional, and integration tests (in `/test`)
 * [Cucumber](http://cukes.info/) with [Capybara](https://github.com/jnicklas/capybara) for acceptance tests (in `/features`)
 
