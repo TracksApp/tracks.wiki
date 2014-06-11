@@ -102,8 +102,8 @@ http://localhost:3000/selenium/ in your browser of choice.
 
 #### Tests doesn't start
 
-Firefox 3.x is required to run the selenium tests properly. It's also recommended to use an english version, to avoid problems due to the locale.
-You can get an old version of firefox "here":http://www.mozilla.org/en-US/firefox/all-older.html.
+Firefox 3.x is required to run the selenium tests properly. It's also recommended to use an English version, to avoid problems due to the locale.
+You can get an old version of firefox [here](http://www.mozilla.org/en-US/firefox/all-older.html).
 
 #### Sqlite3 Lock exceptions
 
