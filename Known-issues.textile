@@ -1,5 +1,0 @@
-h1. Known issues
-
-None reported here
-
-See "Assembla":http://www.assembla.com/spaces/tracks-tickets/tickets?batch=false&tickets_report_id=1&ticket;_id=&commit=Go for all tickets per milestone
