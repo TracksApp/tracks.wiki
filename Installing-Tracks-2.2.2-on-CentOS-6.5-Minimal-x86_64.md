@@ -4,6 +4,7 @@ document state: draft in-progress
 Build Overview
 
 1. Base Operating System
+2. Tracks
 
 
 ## Base Operating System
@@ -294,10 +295,7 @@ Install key and package on CentOS 6.5 64 bit
 # rpm -ivh http://download.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
 ```
 
-Once installed, you can use the default settings, EPEL base is enabled, and update
-```
-# yum update
-```
+Once installed, you can use the default settings; EPEL base is enabled.
 
 ###Virtual Machine?
 If using CentOS as a virtual machine, it is advisable to install virtual machine drivers. Not a requirement, but you will, otherwise, lose functionality with most virtual technology solutions. I am using VMware's solution and use open-vm-tools versus VMware Tools, but it is my personal preference.
@@ -305,7 +303,10 @@ If using CentOS as a virtual machine, it is advisable to install virtual machine
 For installation of open-vm-tools, complete the installation of the EPEL repository, then execute the following:
 ```
 [root@www ~]# yum install open-vm-tools
+```
 
+Results with the following:
+```
 ================================================================================
  Package              Arch          Version                   Repository   Size
 ================================================================================
@@ -323,14 +324,15 @@ Install       4 Package(s)
 Total download size: 5.5 M
 Installed size: 20 M
 Is this ok [y/N]:
-
-# reboot
 ```
 
 Update CentOS using base and EPEL repositories, then reboot.
 ```
 # yum update
+```
 
+Results with:
+```
 ================================================================================
  Package                        Arch    Version                  Repository
 																		   Size
@@ -398,7 +400,7 @@ Total download size: 90 M
 Is this ok [y/N]:
 ```
 
-Restart to utilize the new drivers.
+Restart to utilize the new package and drivers.
 ```
 	# reboot
 ```
