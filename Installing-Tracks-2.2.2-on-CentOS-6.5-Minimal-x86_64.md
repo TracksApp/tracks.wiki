@@ -418,7 +418,6 @@ Restart to utilize the new packages and drivers.
 
 ##2. Prerequisite packages
 
-###Packages
 Including RVM prerequisites, mysql server, apache, and system-config packages for ease of administration.
 reference: https://rvm.io/rvm/prerequisites <-- their list is incomplete!
 Note: sqlite-devel package is required for Tracks and bundler.
