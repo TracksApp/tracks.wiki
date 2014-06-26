@@ -231,8 +231,8 @@ nameserver 8.8.8.8
 nameserver 8.8.4.4
 ```
 
-### Verifying operations
-Use ping for an incomplete test, but it will verify basic interface, routing, and name resolution operation.
+### Verifying operation
+Use ping to verify basic interface, routing, and name resolution operation.
 ```
 [root@www ~]# ping www.google.com -c 5
 PING www.google.com (74.125.239.48) 56(84) bytes of data.
