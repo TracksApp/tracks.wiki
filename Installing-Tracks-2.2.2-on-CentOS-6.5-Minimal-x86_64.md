@@ -2,6 +2,8 @@
 
 _**document state: draft in-progress**_
 
+The purpose of this document is describe the installation process for Tracks 2.2.2 on CentOS 6.5 Minimal x86_64 using epel repository, rvm, mysql, apache, and phusion passenger.
+
 Build Overview
 
 1. Base Operating System
