@@ -279,4 +279,128 @@ Once you have identified you time zone, i.e. Los_Angeles, update the clock file.
 ZONE="America/New_York"
 ```
 
-x
+###EPEL
+EPEL installation steps are as follows:
+
+  Install the repository's key, so the package can be verified and trusted.
+  Installl the repository package for your distribution.
+  Configure, if desired, the repository configuration files found /etc/yum.repos.d.
+
+
+Install key and package on CentOS 6.5 64 bit
+```
+# rpm --import http://ftp.riken.jp/Linux/fedora/epel/RPM-GPG-KEY-EPEL-6
+# rpm -ivh http://download.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+```
+
+Once installed, you can use the default settings, EPEL base is enabled, and update
+```
+# yum update
+```
+
+###Virtual Machine?
+If using CentOS as a virtual machine, it is advisable to install virtual machine drivers. Not a requirement, but you will, otherwise, lose functionality with most virtual technology solutions. I am using VMware's solution and use open-vm-tools versus VMware Tools, but it is my personal preference.
+
+For installation of open-vm-tools, complete the installation of the EPEL repository, then execute the following:
+```
+[root@www ~]# yum install open-vm-tools
+
+
+================================================================================
+ Package              Arch          Version                   Repository   Size
+================================================================================
+Installing:
+ open-vm-tools        x86_64        9.4.0-8.el6               epel        401 k
+Installing for dependencies:
+ dbus                 x86_64        1:1.2.24-7.el6_3          base        207 k
+ libdnet              x86_64        1.12-6.el6                epel         28 k
+ libicu               x86_64        4.2.1-9.1.el6_2           base        4.9 M
+
+Transaction Summary
+================================================================================
+Install       4 Package(s)
+
+Total download size: 5.5 M
+Installed size: 20 M
+Is this ok [y/N]:
+
+# reboot
+```
+
+Update CentOS using base and EPEL repositories, then reboot.
+```
+# yum update
+
+================================================================================
+ Package                        Arch    Version                  Repository
+																		   Size
+================================================================================
+Installing:
+ kernel                         x86_64  2.6.32-431.17.1.el6      updates   28 M
+Updating:
+ audit                          x86_64  2.2-4.el6_5              updates  225 k
+ audit-libs                     x86_64  2.2-4.el6_5              updates   60 k
+ ca-certificates                noarch  2013.1.95-65.1.el6_5     updates  1.1 M
+ centos-release                 x86_64  6-5.el6.centos.11.2      updates   20 k
+ coreutils                      x86_64  8.4-31.el6_5.1           updates  3.0 M
+ coreutils-libs                 x86_64  8.4-31.el6_5.1           updates   50 k
+ curl                           x86_64  7.19.7-37.el6_5.3        updates  194 k
+ device-mapper-multipath        x86_64  0.4.9-72.el6_5.2         updates  117 k
+ device-mapper-multipath-libs   x86_64  0.4.9-72.el6_5.2         updates  181 k
+ device-mapper-persistent-data  x86_64  0.2.8-4.el6_5            updates  1.1 M
+ dracut                         noarch  004-336.el6_5.2          updates  122 k
+ dracut-kernel                  noarch  004-336.el6_5.2          updates   24 k
+ ethtool                        x86_64  2:3.5-1.4.el6_5          updates  101 k
+ glib2                          x86_64  2.26.1-7.el6_5           updates  1.6 M
+ glibc                          x86_64  2.12-1.132.el6_5.2       updates  3.8 M
+ glibc-common                   x86_64  2.12-1.132.el6_5.2       updates   14 M
+ grep                           x86_64  2.6.3-4.el6_5.1          updates  229 k
+ initscripts                    x86_64  9.03.40-2.el6.centos.1   updates  940 k
+ iproute                        x86_64  2.6.32-32.el6_5          updates  365 k
+ kernel-firmware                noarch  2.6.32-431.17.1.el6      updates   13 M
+ kpartx                         x86_64  0.4.9-72.el6_5.2         updates   58 k
+ krb5-libs                      x86_64  1.10.3-15.el6_5.1        updates  761 k
+ libblkid                       x86_64  2.17.2-12.14.el6_5       updates  115 k
+ libcurl                        x86_64  7.19.7-37.el6_5.3        updates  166 k
+ libuuid                        x86_64  2.17.2-12.14.el6_5       updates   68 k
+ libxml2                        x86_64  2.7.6-14.el6_5.1         updates  800 k
+ mdadm                          x86_64  3.2.6-7.el6_5.2          updates  337 k
+ mysql-libs                     x86_64  5.1.73-3.el6_5           updates  1.2 M
+ nspr                           x86_64  4.10.2-1.el6_5           updates  113 k
+ nss                            x86_64  3.15.3-6.el6_5           updates  822 k
+ nss-softokn                    x86_64  3.14.3-10.el6_5          updates  265 k
+ nss-softokn-freebl             x86_64  3.14.3-10.el6_5          updates  157 k
+ nss-sysinit                    x86_64  3.15.3-6.el6_5           updates   40 k
+ nss-tools                      x86_64  3.15.3-6.el6_5           updates  358 k
+ nss-util                       x86_64  3.15.3-1.el6_5           updates   64 k
+ openldap                       x86_64  2.4.23-34.el6_5.1        updates  265 k
+ openssl                        x86_64  1.0.1e-16.el6_5.7        updates  1.5 M
+ p11-kit                        x86_64  0.18.5-2.el6_5.2         updates   94 k
+ p11-kit-trust                  x86_64  0.18.5-2.el6_5.2         updates   71 k
+ postfix                        x86_64  2:2.6.6-6.el6_5          updates  2.0 M
+ psmisc                         x86_64  22.6-19.el6_5            updates   81 k
+ python                         x86_64  2.6.6-52.el6             updates   74 k
+ python-libs                    x86_64  2.6.6-52.el6             updates  5.3 M
+ selinux-policy                 noarch  3.7.19-231.el6_5.3       updates  825 k
+ selinux-policy-targeted        noarch  3.7.19-231.el6_5.3       updates  2.8 M
+ tzdata                         noarch  2014b-3.24.el6           updates  452 k
+ upstart                        x86_64  0.6.5-13.el6_5.3         updates  177 k
+ util-linux-ng                  x86_64  2.17.2-12.14.el6_5       updates  1.5 M
+ yum                            noarch  3.2.29-43.el6.centos     updates  996 k
+ yum-plugin-fastestmirror       noarch  1.1.30-17.el6_5          updates   28 k
+
+Transaction Summary
+================================================================================
+Install       1 Package(s)
+Upgrade      50 Package(s)
+
+Total download size: 90 M
+Is this ok [y/N]:
+```
+
+Restart to utilize the new drivers.
+```
+	# reboot
+```
+
+##Tracks
