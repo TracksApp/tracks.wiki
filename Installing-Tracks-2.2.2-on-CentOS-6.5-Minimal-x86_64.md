@@ -33,7 +33,7 @@ http://www.centos.org/docs/5/html/Deployment_Guide-en-US/s1-networkscripts-inter
 The default interface settings will be as follows with the exception that your HWADDR and UUID will differ:
 
 `[root@localhost ~]# cat /etc/sysconfig/network-scripts/ifcfg-eth0`
-``
+
 `DEVICE=eth0`
 `HWADDR=00:0C:29:C5:0D:BD`
 `TYPE=Ethernet`
