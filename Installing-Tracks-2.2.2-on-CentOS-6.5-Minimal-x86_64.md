@@ -305,7 +305,6 @@ For installation of open-vm-tools, complete the installation of the EPEL reposit
 ```
 [root@www ~]# yum install open-vm-tools
 
-
 ================================================================================
  Package              Arch          Version                   Repository   Size
 ================================================================================
