@@ -577,6 +577,7 @@ $ sudo  service sshd restart
 ##4. MySQL database
 
 Initial MySQL configuration.
+
 Start mysql
 ```
 $ sudo service mysqld start
