@@ -1,5 +1,6 @@
-# Installing Tracks 2.2.2 on CentOS 6.5 Minimal x86_64
-document state: draft in-progress
+# Installing Tracks 2.2.2 on CentOS 6.5 Minimal x86_64 (draft)
+
+_**document state: draft in-progress**_
 
 Build Overview
 
