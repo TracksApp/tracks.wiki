@@ -7,7 +7,7 @@ Build Overview
 2. Tracks
 
 
-## Base Operating System
+## 1. Base Operating System
 
 Base CentOS Installation Task Overview
 *   Obtain media
@@ -401,9 +401,131 @@ Total download size: 90 M
 Is this ok [y/N]:
 ```
 
-Restart to utilize the new package and drivers.
+Restart to utilize the new packages and drivers.
 ```
 	# reboot
 ```
 
-##Tracks
+##2. Tracks
+###Install Tracks prerequisites.
+Including RVM prerequisites, mysql server, apache, and system-config packages for ease of administration.
+reference: https://rvm.io/rvm/prerequisites <-- their list is incomplete!
+Note: sqlite-devel package is required for Tracks and bundler.
+Note: libxml2-devel, libxslt, and libxslt-devel packagea is required for Tracks, specifically for nokogiri.
+Note: httpd-devel and libcurl-devel and dependencies packages are required for passenger.
+
+```
+# yum install gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison iconv-devel sqlite-devel libxml2-devel libxslt libxslt-devel mysql-server mysql-devel httpd httpd-devel libcurl-devel nodejs git subversion system-config-network-tui system-config-firewall-tui
+```
+	
+Results with:
+```
+================================================================================
+ Package                    Arch   Version                        Repository
+																		   Size
+================================================================================
+Installing:
+ autoconf                   noarch 2.63-5.1.el6                   base    781 k
+ automake                   noarch 1.11.1-4.el6                   base    550 k
+ bison                      x86_64 2.4.1-5.el6                    base    637 k
+ gcc-c++                    x86_64 4.4.7-4.el6                    base    4.7 M
+ git                        x86_64 1.7.1-3.el6_4.1                base    4.6 M
+ httpd                      x86_64 2.2.15-30.el6.centos           updates 821 k
+ httpd-devel                x86_64 2.2.15-30.el6.centos           updates 150 k
+ libcurl-devel              x86_64 7.19.7-37.el6_5.3              updates 244 k
+ libffi-devel               x86_64 3.0.5-3.2.el6                  base     18 k
+ libtool                    x86_64 2.2.6-15.5.el6                 base    564 k
+ libxml2-devel              x86_64 2.7.6-14.el6_5.1               updates 1.1 M
+ libxslt                    x86_64 1.1.26-2.el6_3.1               base    452 k
+ libxslt-devel              x86_64 1.1.26-2.el6_3.1               base    561 k
+ libyaml-devel              x86_64 0.1.6-1.el6                    epel     91 k
+ mysql-devel                x86_64 5.1.73-3.el6_5                 updates 129 k
+ mysql-server               x86_64 5.1.73-3.el6_5                 updates 8.6 M
+ nodejs                     x86_64 0.10.28-1.el6                  epel    497 k
+ openssl-devel              x86_64 1.0.1e-16.el6_5.7              updates 1.2 M
+ patch                      x86_64 2.6-6.el6                      base     90 k
+ readline-devel             x86_64 6.0-4.el6                      base    134 k
+ sqlite-devel               x86_64 3.6.20-1.el6                   base     81 k
+ subversion                 x86_64 1.6.11-10.el6_5                updates 2.3 M
+ system-config-firewall-tui noarch 1.2.27-5.el6                   base     37 k
+ system-config-network-tui  noarch 1.6.0.el6.2-1.el6              base    1.2 M
+ zlib-devel                 x86_64 1.2.3-29.el6                   base     44 k
+Installing for dependencies:
+ apr                        x86_64 1.3.9-5.el6_2                  base    123 k
+ apr-devel                  x86_64 1.3.9-5.el6_2                  base    176 k
+ apr-util                   x86_64 1.3.9-3.el6_0.1                base     87 k
+ apr-util-devel             x86_64 1.3.9-3.el6_0.1                base     69 k
+ apr-util-ldap              x86_64 1.3.9-3.el6_0.1                base     15 k
+ c-ares19                   x86_64 1.9.1-5.el6.3                  epel     73 k
+ cloog-ppl                  x86_64 0.15.7-1.2.el6                 base     93 k
+ cpp                        x86_64 4.4.7-4.el6                    base    3.7 M
+ crda                       x86_64 1.1.1_2010.11.22-1.el6         base     23 k
+ cyrus-sasl-devel           x86_64 2.1.23-13.el6_3.1              base    302 k
+ db4-cxx                    x86_64 4.7.25-18.el6_4                base    588 k
+ db4-devel                  x86_64 4.7.25-18.el6_4                base    6.6 M
+ dbus-python                x86_64 0.83.0-6.1.el6                 base    204 k
+ expat-devel                x86_64 2.0.1-11.el6_2                 base    120 k
+ gcc                        x86_64 4.4.7-4.el6                    base     10 M
+ glibc-devel                x86_64 2.12-1.132.el6_5.2             updates 978 k
+ glibc-headers              x86_64 2.12-1.132.el6_5.2             updates 608 k
+ gnutls                     x86_64 2.8.5-14.el6_5                 updates 346 k
+ http-parser                x86_64 2.0-4.20121128gitcd01361.el6   epel     22 k
+ httpd-tools                x86_64 2.2.15-30.el6.centos           updates  73 k
+ iw                         x86_64 3.10-1.1.el6                   base     55 k
+ kernel-headers             x86_64 2.6.32-431.17.1.el6            updates 2.9 M
+ keyutils-libs-devel        x86_64 1.4-4.el6                      base     28 k
+ krb5-devel                 x86_64 1.10.3-15.el6_5.1              updates 495 k
+ libcom_err-devel           x86_64 1.41.12-18.el6                 base     32 k
+ libgcrypt-devel            x86_64 1.4.5-11.el6_4                 base    118 k
+ libgomp                    x86_64 4.4.7-4.el6                    base    118 k
+ libgpg-error-devel         x86_64 1.7-4.el6                      base     14 k
+ libidn-devel               x86_64 1.18-2.el6                     base    137 k
+ libnl                      x86_64 1.1.4-2.el6                    base    121 k
+ libproxy                   x86_64 0.3.0-4.el6_3                  base     39 k
+ libproxy-bin               x86_64 0.3.0-4.el6_3                  base    8.2 k
+ libproxy-python            x86_64 0.3.0-4.el6_3                  base    8.4 k
+ libselinux-devel           x86_64 2.0.94-5.3.el6_4.1             base    136 k
+ libsepol-devel             x86_64 2.0.41-4.el6                   base     64 k
+ libstdc++-devel            x86_64 4.4.7-4.el6                    base    1.6 M
+ libuv                      x86_64 1:0.10.27-1.el6                epel     55 k
+ libyaml                    x86_64 0.1.6-1.el6                    epel     52 k
+ mailcap                    noarch 2.1.31-2.el6                   base     27 k
+ mpfr                       x86_64 2.4.1-6.el6                    base    157 k
+ mysql                      x86_64 5.1.73-3.el6_5                 updates 894 k
+ ncurses-devel              x86_64 5.7-3.20090208.el6             base    642 k
+ neon                       x86_64 0.29.3-3.el6_4                 base    119 k
+ openldap-devel             x86_64 2.4.23-34.el6_5.1              updates 1.1 M
+ pakchois                   x86_64 0.4-3.2.el6                    base     21 k
+ pciutils                   x86_64 3.1.10-2.el6                   base     85 k
+ perl                       x86_64 4:5.10.1-136.el6               base     10 M
+ perl-DBD-MySQL             x86_64 4.013-3.el6                    base    134 k
+ perl-DBI                   x86_64 1.609-4.el6                    base    705 k
+ perl-Error                 noarch 1:0.17015-4.el6                base     29 k
+ perl-Git                   noarch 1.7.1-3.el6_4.1                base     28 k
+ perl-Module-Pluggable      x86_64 1:3.90-136.el6                 base     40 k
+ perl-Pod-Escapes           x86_64 1:1.04-136.el6                 base     32 k
+ perl-Pod-Simple            x86_64 1:3.13-136.el6                 base    212 k
+ perl-URI                   noarch 1.40-2.el6                     base    117 k
+ perl-libs                  x86_64 4:5.10.1-136.el6               base    578 k
+ perl-version               x86_64 3:0.77-136.el6                 base     51 k
+ ppl                        x86_64 0.10.2-11.el6                  base    1.3 M
+ python-ethtool             x86_64 0.6-5.el6                      base     31 k
+ python-iwlib               x86_64 0.1-1.2.el6                    base     14 k
+ rsync                      x86_64 3.0.6-9.el6_4.1                base    334 k
+ usermode                   x86_64 1.102-3.el6                    base    187 k
+ v8                         x86_64 1:3.14.5.10-8.el6              epel    3.0 M
+ wireless-tools             x86_64 1:29-5.1.1.el6                 base     94 k
+
+Transaction Summary
+================================================================================
+Install      89 Package(s)
+
+Total download size: 79 M
+Installed size: 240 M
+Is this ok [y/N]:
+```
+
+###Validate RVM prerequisites.
+```
+    # for name in {bash,awk,sed,grep,ls,cp,tar,curl,gunzip,bunzip2,git,svn} ; do which $name ;  done
+```
