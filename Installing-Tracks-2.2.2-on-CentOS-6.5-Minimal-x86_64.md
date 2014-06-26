@@ -413,7 +413,7 @@ Is this ok [y/N]:
 
 Restart to utilize the new packages and drivers.
 ```
-	# reboot
+# reboot
 ```
 
 ##2. Prerequisite packages
