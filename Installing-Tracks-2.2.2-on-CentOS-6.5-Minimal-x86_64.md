@@ -9,7 +9,7 @@ Build Overview
 1. Base operating system
 1. Prerequisite packages
 1. User account & sudo
-1. MysQL database
+1. MySQL database
 1. Ruby Version Manager
 1. Ruby 1.9
 1. Bundler
