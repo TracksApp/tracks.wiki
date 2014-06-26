@@ -1100,7 +1100,6 @@ In the course of using ruby, rails, and passenger, you may need to create multip
 
 With Tracks, update the site.yml to use a subdir, then update Apache's configuration to reflect the virtual host shown below. So for www.somedomain.com we will use subdir tracks which result with http://www.somedomain.com/tracks.
 
-???Is this really needed? Confusing for it appears to be functioning with it commented out.???
 Remove the comment '#' and update to read subdir: "/tracks"
 ```
 $ vi /home/tracks/tracks/config/site.yml
