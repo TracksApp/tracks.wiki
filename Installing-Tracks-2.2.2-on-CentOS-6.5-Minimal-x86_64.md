@@ -276,7 +276,7 @@ Chihuahua       Havana         Miquelon       Santa_Isabel
 [root@www ~]#
 ```
 
-Once you have identified you time zone, i.e. Los_Angeles, update the clock file.
+Once you have identified your time zone, i.e. Los_Angeles, update the clock file.
 ```
 [root@www ~]# vi /etc/sysconfig/clock
 ZONE="America/New_York"
