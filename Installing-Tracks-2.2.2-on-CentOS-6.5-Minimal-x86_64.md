@@ -709,7 +709,7 @@ Phusion Passenger version 4.0.44
 
 ##9. Tracks 2.2.2
 
-Important! At the time of writing this build, the build of Tracks 2.2.2 or 2.3 developement versions from github failed and status on github build status was fails. As of June 26, 2014, 2.2.2 github build status read success for 2.2.2. Nonetheless, I am using and would advise using the 2.2.2 tarball, rev gbc8b817, using the "Get Tracks" link from http://getontracks.org/.
+Important! At the time of writing this build, the build of Tracks 2.2.2 or 2.3 development failed. Not surprisingly, github build status was _failed_. As of June 26, 2014, 2.2.2 github build status read success for 2.2.2. Nonetheless, I am using and would advise, initially, using the 2.2.2 tarball, rev gbc8b817, using the "Get Tracks" link from http://getontracks.org/. 
 
 ###Unpack
 ```
