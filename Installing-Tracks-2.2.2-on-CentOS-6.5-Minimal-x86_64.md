@@ -991,7 +991,7 @@ Update Tracks' production.rb static assets to false in preparation for using Pas
 ```
 $ vi ~/tracks/config/environments/production.rb
 
-config.serve_static_assets = true
+config.serve_static_assets = false
 ```
 
 ###Apache2 configuration
