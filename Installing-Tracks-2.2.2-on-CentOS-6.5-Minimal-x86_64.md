@@ -987,11 +987,11 @@ LoadModule passenger_module /home/tracks/.rvm/gems/ruby-1.9.3-p547/gems/passenge
 ```
 
 ###Static Assets
-Update Tracks' production.rb static assets to false in preparation for using Passenger with Apache2
+Update Tracks' production.rb static assets to false in preparation for using Passenger with Apache2.
 ```
 $ vi environments/production.rb
 
-config.serve_static_assets to true.
+config.serve_static_assets to true
 ```
 
 ###Apache2 configuration
