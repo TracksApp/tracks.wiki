@@ -986,8 +986,8 @@ LoadModule passenger_module /home/tracks/.rvm/gems/ruby-1.9.3-p547/gems/passenge
 </IfModule>
 ```
 
-##Static Assets
-Update production.rb static assets to false in preparation for using Apache2
+###Static Assets
+Update Tracks' production.rb static assets to false in preparation for using Passenger with Apache2
 ```
 $ vi environments/production.rb
 
