@@ -17,6 +17,7 @@ Build Overview
 
 ## 1. Base operating system
 See my article at the github wiki repository below:
+
 `https://github.com/rharmonson/techwiki/wiki/CentOS-6.5-Minimal-x86_64-Base-Installation-Guide`
 
 ##2. Prerequisite packages
