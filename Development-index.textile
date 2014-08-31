@@ -11,6 +11,7 @@ h1. Development Index
 * [[Setting up a development environment]]
 * "API Documentation":http://rubydoc.info/github/TracksApp/tracks
 * [[Development tips and tricks]]
+* [[Tools]]
 
 h2. Development Ideas
 
