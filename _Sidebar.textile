@@ -4,7 +4,7 @@
 * [[Tips and Tricks]]
 * [[Development Index]]
 * [[Tracks Hosting]]
-* [[Calendar Integration]]
+* [[Integration]]
 * [[Contributors]]
 * [[Users Manual]]
 
