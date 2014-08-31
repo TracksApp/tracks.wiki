@@ -19,7 +19,6 @@ Find out more:
 * [[Keyboard Shortcuts]]
 * [[Tips and Tricks]]
 * [[Help-&-Support]]
-* [[Known Issues]]
 * [[Development Index]]
 * [[Integration]]
 * [[Contributors]]
