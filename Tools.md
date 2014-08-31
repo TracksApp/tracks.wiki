@@ -11,3 +11,4 @@ The following services are used to help run the Tracks project:
 | [Read the Docs](https://readthedocs.org/) | documentation _(experimental, not public)_ | @zoombody |
 | [Heroku](https://www.heroku.com/) | Tracks demo instance _(experimental, not public)_ | @zoombody |
 | [Twitter](https://twitter.com/) | Twitter communication | @zoombody |
+| [Gratipay](https://gratipay.com/) | donations | @zoombody |
