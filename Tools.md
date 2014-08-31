@@ -12,4 +12,4 @@ The following services are used to help run the Tracks project:
 | [Heroku](https://www.heroku.com/) | Tracks demo instance _(experimental, not public)_ | @zoombody |
 | [Twitter](https://twitter.com/) | Twitter communication | @zoombody |
 | [GroupTweet](http://www.grouptweet.com/) | Twitter communication | @zoombody |
-| [Gratipay](https://gratipay.com/) | donations | @zoombody |
+| [Gratipay](https://gratipay.com/) | donations | _same as Twitter_ |
