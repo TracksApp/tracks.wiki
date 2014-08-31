@@ -1,5 +1,5 @@
 * [[Installation Index]]
-* [[Help-&-Support]]
+* [[Help & Support]]
 * [[Keyboard Shortcuts]]
 * [[Tips and Tricks]]
 * [[Development Index]]
