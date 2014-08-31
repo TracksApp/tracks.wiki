@@ -8,3 +8,5 @@ The following services are used to help run the Tracks project:
 | [Travis CI](https://travis-ci.org/) | continuous integration | _same as GitHub_ |
 | [Code Climate](https://codeclimate.com/) | code quality analysis | _same as GitHub_ |
 | [Gemnasium](https://gemnasium.com/) | dependency monitoring | _same as GitHub_ |
+| [Read the Docs](https://readthedocs.org/) | documentation -- _ALPHA_ | @zoombody |
+| [Heroku](https://www.heroku.com/) | Tracks demo instance -- _ALPHA_ | @zoombody |
