@@ -2,7 +2,7 @@ The following services are used to help run the Tracks project:
 
 | Service | Function | Administrators |
 | ------- | -------- | -------------- |
-| [GitHub](https://github.com/) | source, issues, wiki | @bsag, @lrbalt, @zoombody |
+| [GitHub](https://github.com/) | source, issues, wiki, website | @bsag, @lrbalt, @zoombody |
 | [Google Groups](http://groups.google.com/) | mailing list | @lrbalt, @zoombody |
 | [Namecheap](https://www.namecheap.com/) | getontracks.org domain registration | @zoombody |
 | [Travis CI](https://travis-ci.org/) | continuous integration | _same as GitHub_ |
