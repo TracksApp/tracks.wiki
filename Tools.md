@@ -1,4 +1,4 @@
-The following services are used to develop and administer Tracks:
+The following services are used to help run the Tracks project:
 
 | Service | Function | Administrators |
 | ------- | -------- | -------------- |
