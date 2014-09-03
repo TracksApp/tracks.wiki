@@ -4,7 +4,7 @@ The following services are used to help run the Tracks project:
 | ------- | -------- | -------------- |
 | [GitHub](https://github.com/) | source, issues, wiki, website | @bsag, @lrbalt, @zoombody |
 | [Google Groups](http://groups.google.com/) | mailing list | @lrbalt, @zoombody |
-| [Namecheap](https://www.namecheap.com/) | getontracks.org domain registration | @zoombody |
+| [Namecheap](https://www.namecheap.com/) | getontracks.org domain registration | @zoombody, @lrbalt |
 | [Travis CI](https://travis-ci.org/) | continuous integration | _same as GitHub_ |
 | [Code Climate](https://codeclimate.com/) | code quality analysis | _same as GitHub_ |
 | [Gemnasium](https://gemnasium.com/) | dependency monitoring | _same as GitHub_ |
