@@ -1,6 +1,6 @@
 # Contributors
 
-GitHub provides a [list of code contributions](https://github.com/TracksApp/tracks/graphs/contributors), though its history is inaccurate prior to the move to GitHub in 2008.
+GitHub provides a [list of code contributions](https://github.com/TracksApp/tracks/graphs/contributors), though its history is inaccurate prior to Tracks' move to GitHub in 2008.
 
 Additionally, the following people have been involved with Tracks in some way, by contributing to the code or design:
 
