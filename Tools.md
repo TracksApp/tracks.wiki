@@ -14,4 +14,4 @@ The following services are used to help run the Tracks project:
 | [GroupTweet](http://www.grouptweet.com/) | Twitter communication | @zoombody |
 | [Gratipay](https://gratipay.com/TracksApp/) | donations | _same as Twitter_ |
 | [Assembla](https://www.assembla.com/spaces/tracks-tickets/) | archive of old issues | @02strich, @bsag, @zoombody, @epall, @mattr-, @lrbalt, @maddentim |
-| [IRC](irc://irc.freenode.net/tracks) | chat | @zoombody |
+| [IRC](irc://chat.freenode.net/tracks) | chat | @zoombody |
