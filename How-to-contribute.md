@@ -2,7 +2,7 @@ All contributions are welcome. We like to see contributions like for example:
 
 * Tutorials on installing Tracks in various environments. <BR>They can be added to the wiki on github
 * Tutorials on using Tracks (user manual). <BR>They can be added to the wiki on github
-* Reporting issues you have with Tracks (bugs, enhancements). <BR>Please use Assembla for reporting issues, we do not use guthub for issue management
+* Reporting issues you have with Tracks (bugs, enhancements). 
 * Bugfixes, enhancements: pull requests. <BR>We review pull requests on github. For enhancements it would be great to first discuss them on the mailing list so you can figure out if it could be merged or not. You may use the wiki too to describe your change if it is too big for an email.
 
 To clone Tracks:
