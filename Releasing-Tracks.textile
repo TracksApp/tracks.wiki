@@ -3,7 +3,8 @@ These steps are for maintainers with commit access.
 # _(Major release only)_ Make sure documentation is up to date in master. Don't change the version number yet!
 ** /README.md
 ** everything in /doc
-# _(Major release only)_ Create maintenance branch for release. For example: <code>git checkout -b 2.0_branch</code>
+# _(Major release only)_ Create maintenance branch for release. For example:
+<pre><code>git checkout -b 2.0_branch</code></pre>
 # Update version numbers and check copyright dates
 ** /README.md
 ** everything in /doc
