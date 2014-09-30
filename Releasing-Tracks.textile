@@ -1,5 +1,3 @@
-h1. Releasing Tracks
-
 These steps are for maintainers with commit access.
 
 # _(Major release only)_ Make sure documentation is up to date in master. Don't change the version number yet!
