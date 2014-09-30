@@ -86,4 +86,4 @@ The project, context, tag view are all looking the same and is re-using the same
 * redo the page listing all contexts
 
 ## Other ideas?
-I'm playing around with some ideas in [my own sandbox](https://github.com/zoombody/tracks/tree/ui-development). --zoombody
+I'm playing around with some ideas in [my own sandbox](https://github.com/dnrce/tracks/tree/ui-development). --dnrce
