@@ -16,7 +16,10 @@ These steps are for maintainers with commit access.
 # Tag the release:
 <pre><code>git tag v2.0
 git push upstream --tags</code></pre>
-# _(Major release only)_ Update the version 
+# _(Major release only)_ Update the version numbers in master to the next development milestone
+** /README.md
+** everything in /doc
+** /config/initializers/tracks.rb
 # Publicize the new release
 ** Post on the Tracks website
 ** Update the IRC topic
