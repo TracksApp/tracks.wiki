@@ -24,5 +24,7 @@ Example on how to run the Tracks container:
 References:
 
 https://github.com/staannoe/tracks
+
 https://registry.hub.docker.com/u/staannoe/tracks/
+
 http://www.getontracks.org/
