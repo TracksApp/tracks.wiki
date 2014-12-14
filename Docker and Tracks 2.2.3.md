@@ -20,7 +20,9 @@ For production use it is highly recommended to update the `site.yml.template` wi
 Example on how to run the Tracks container:
 
      `docker run -d --name=tracks -p 80:80 staannoe/tracks`
+
  (This is the only command you need to issue to get Tracks running given you have Docker running on the machine)
+<p>
 References:
 <p>
 https://github.com/staannoe/tracks
