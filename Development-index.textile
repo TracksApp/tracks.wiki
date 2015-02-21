@@ -7,7 +7,6 @@ h1. Development Index
 * [[Upgrading Rails]]
 * [[Translating Tracks]]
 * [[Releasing Tracks]]
-* [[Updating the manual]]
 * [[Setting up a development environment]]
 * "API Documentation":http://rubydoc.info/github/TracksApp/tracks
 * [[Development tips and tricks]]
