@@ -28,7 +28,7 @@ Reference: https://rvm.io/rvm/prerequisites <-- their list is incomplete!
 
 Note: sqlite-devel package is required for Tracks and bundler.
 
-Note: libxml2-devel, libxslt, and libxslt-devel packagea is required for Tracks, specifically, nokogiri.
+Note: libxml2-devel, libxslt, and libxslt-devel package is required for Tracks, specifically, nokogiri.
 
 Note: httpd-devel and libcurl-devel and dependencies packages are required for passenger.
 
