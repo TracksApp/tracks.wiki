@@ -4,7 +4,7 @@ The following services are used to help run the Tracks project:
 | ------- | -------- | -------------- |
 | [GitHub](https://github.com/TracksApp) | source, issues, wiki, website | @bsag, @lrbalt, @dnrce, @mattr- |
 | [Google Groups](http://groups.google.com/group/TracksApp) | mailing list | @lrbalt, @dnrce, @mattr- |
-| [Namecheap](https://www.namecheap.com/) | getontracks.org domain registration | @dnrce, @lrbalt |
+| [Namecheap](https://www.namecheap.com/) | getontracks.org domain registration | @dnrce, @lrbalt, @mattr- |
 | [Travis CI](https://travis-ci.org/TracksApp/tracks) | continuous integration | _same as GitHub_ |
 | [Code Climate](https://codeclimate.com/github/TracksApp/tracks) | code quality analysis | _same as GitHub_ |
 | [Gemnasium](https://gemnasium.com/TracksApp) | dependency monitoring | _same as GitHub_ |
