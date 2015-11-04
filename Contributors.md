@@ -5,6 +5,9 @@ GitHub provides a [list of code contributions](https://github.com/TracksApp/trac
 Additionally, the following people have been involved with Tracks in some way, by contributing to the code or design:
 
 * [bsag](http://www.rousette.org.uk/projects) (original developer)
+* [Matt Rogers](http://mattr.info)
+* Dan Rice
+* [Reinier Balt](http://www.balt.nu/lrbalt)
 * [Nicholas Lee](http://stateless.geek.nz/)
 * Lolindrath
 * Jim Ray
@@ -15,7 +18,6 @@ Additionally, the following people have been involved with Tracks in some way, b
 * Jim Strupp
 * Eric Lesh
 * Damien Cirotteau
-* [Reinier Balt](http://www.balt.nu/lrbalt)
 * Jacqui Maher
 * James Kebinger
 * Jeffrey Gipson
