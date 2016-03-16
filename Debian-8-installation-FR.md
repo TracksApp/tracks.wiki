@@ -1,7 +1,7 @@
 Installer tracks avec mariadb et apache2
 
 # Dépendances
-    apt-get install git ruby rubygems mariadb-client mariadb-server
+    apt-get install git ruby rubygems ruby-dev mariadb-client mariadb-server
     gem update --system
     gem install bundler
 
@@ -26,7 +26,17 @@ Installer tracks avec mariadb et apache2
 # Installation des dépendances ruby
 
 Éditez le fichier GemFile à la racine de **tracks** et commenter la ligne sqlite3
+
     #gem "sqlite3", group: :sqlite
 
-puis lancer 
+puis dans le répertoire /opt/tracks lancer 
+
     bundle install --without development test
+
+# Configuration
+copier les fichier database.yml.tmpl et site.yml.tmpl to database.yml et site.yml dans le sous répertoire config.
+
+Éditez ensuite database.yml remplissant les paramètres mysql.
+
+Changez le salt et l'émail de site.yml 
+
