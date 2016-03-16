@@ -1,7 +1,7 @@
 Installer tracks avec mariadb et apache2
 
 # Dépendances
-    apt-get install git ruby rubygems ruby-dev mariadb-client mariadb-server
+    apt-get install git ruby rubygems ruby-dev mariadb-client mariadb-server libmariadb-client-lgpl-dev
     gem update --system
     gem install bundler
 
@@ -34,9 +34,18 @@ puis dans le répertoire /opt/tracks lancer
     bundle install --without development test
 
 # Configuration
-copier les fichier database.yml.tmpl et site.yml.tmpl to database.yml et site.yml dans le sous répertoire config.
+Dans le sous répertoire config, copiez les fichier database.yml.tmpl et site.yml.tmpl to database.yml et site.yml.
 
 Éditez ensuite database.yml remplissant les paramètres mysql.
 
-Changez le salt et l'émail de site.yml 
+et dans site.yml changez le salt et l'émail et la timezone: 
 
+time_zone: "Paris"
+
+## Peupler la base sql
+
+    bundle exec rake db:migrate RAILS_ENV=production
+
+## compiler les assets
+
+    bundle exec rake assets:precompile RAILS_ENV=production
