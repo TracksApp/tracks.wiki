@@ -18,3 +18,4 @@ The following services are used to help run the Tracks project:
 | [IRC](irc://chat.freenode.net/tracks) | chat | @dnrce |
 | [Transifex](https://www.transifex.com/projects/p/tracksapp/) | translations _(experimental, not public)_ | @dnrce |
 | [Docker Hub](https://hub.docker.com/r/tracksapp/) | Docker images | @dnrce |
+| [deppbot](https://www.deppbot.com/) | dependency updates | _same as GitHub_ |
