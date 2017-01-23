@@ -21,7 +21,7 @@ Recently updated install instructions:
 * [[Installing Tracks from git on Gentoo (ebuild)]]
 * [[Installing Tracks on OpenShift and using Mailgun to email todos to Tracks]]
 * [[Installing Tracks 2.2.2 on CentOS 6.5 Minimal x86_64]]
-
+* [[Installing Tracks 2.3.0 on Ubuntu 14.04 LTS on AWS with SSL support]]
 
 Past install instructions
 
