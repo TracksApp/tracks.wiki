@@ -1,4 +1,4 @@
-h1. Installation Index
+h1. Installation
 
 h2. General information
 
