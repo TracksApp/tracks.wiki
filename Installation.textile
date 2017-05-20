@@ -40,8 +40,7 @@ Past install instructions
 
 h2. Installing from other than source code:
 
-* [[Tracks 2.3.0 on Docker]] 
-* <a href="https://bitbucket.org/lzlarryli/getontracks_via_docker"> Another Tracks Docker image with installation instructions</a>.
+* [[Tracks 2.3.0 on Docker]]
  
 h2. Specific instructions for webhosters:
 
