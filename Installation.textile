@@ -4,7 +4,7 @@ h2. General information
 
 Installing tracks from source code is complicated. Possible ways of getting tracks running are:
 * If you want to host the system on your local machine or your own, then try a ready-made stack like one from "BitNami":http://bitnami.org/stack/tracks. You can download free, all-in-one native installers for Windows, Linux and OS X. You can also find VMWare virtual machines and images for the Amazon Cloud.
-* [Turnkey Linux](https://www.turnkeylinux.org/tracks) offers pre-built Tracks appliances in several formats.
+* "Turnkey Linux":https://www.turnkeylinux.org/tracks offers pre-built Tracks appliances in several formats.
 * If you want to use a hosted service, then look at the list of free and commercial tracks hosted services at [[Hosted Tracks]].
 * You can also install the whole stack from source (see below).
 
