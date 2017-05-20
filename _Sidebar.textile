@@ -1,4 +1,4 @@
-* [[Installation Index]]
+* [[Installation]]
 * [[Help & Support]]
 * [[Keyboard Shortcuts]]
 * [[Tips and Tricks]]
