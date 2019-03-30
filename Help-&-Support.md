@@ -1,7 +1,7 @@
 The following are sources for help and support:
 
 * [[Users-manual]] for non-programmers
-* [Users manual/Indroduction manual for using Tracks](http://www.sourcerystudios.se/images/pdf/tracks_instructions.pdf)
+* [Users manual/Introduction manual for using Tracks](http://www.sourcerystudios.se/images/pdf/tracks_instructions.pdf)
 * This wiki
 * Mailing list: http://groups.google.com/group/TracksApp
 
