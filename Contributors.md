@@ -29,3 +29,4 @@ Additionally, the following people have been involved with Tracks in some way, b
 * MHarris (full name?)
 * Simon Rozet
 * Darren Cato
+* Jyri-Petteri ”ZeiP” Paloposki
