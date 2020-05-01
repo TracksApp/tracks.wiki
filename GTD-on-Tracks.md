@@ -92,8 +92,8 @@ This doesn't only apply to Tracks or GTD in general, but every personal time man
 
 ## Relation to Other Methods
 Orthogonal methods:
- * Pareto principle (80/20 Rule)
- * Eisenhower Matrix
+ * [Pareto principle (80/20 Rule)](https://en.wikipedia.org/wiki/Pareto_principle)
+ * [Eisenhower Matrix](https://www.eisenhower.me/eisenhower-matrix/)
  * Not-to-do list
 
 ## Where Tracks & GTD Does Not Help
