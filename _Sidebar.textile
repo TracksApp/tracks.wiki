@@ -2,7 +2,7 @@
 * [[Help & Support]]
 * [[Keyboard Shortcuts]]
 * [[Tips and Tricks]]
-* [[Development Index]]
+* [[Development and contributions]]
 * [[Hosted Tracks]]
 * [[Integration]]
 * [[Contributors]]
