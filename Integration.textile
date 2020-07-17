@@ -1,6 +1,12 @@
-h1. Integrating Tracks with other applications.
+h2. Integrating Tracks with other applications.
 
 * [[Outlook Integration]]
 * [[Evolution Integration]]
 * [[Google Calendar Integration]]
 * [[Cloudmailin Integration]]
+
+h2. Applications for using Tracks
+
+* "SailfishOS mobile application":https://openrepos.net/content/zeip/tracks (also available in Jolla store)
+
+See also the REST API documentation you can find by clicking the question mark in your Tracks installation.
