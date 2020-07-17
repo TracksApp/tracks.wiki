@@ -1,5 +1,3 @@
-h1. Development Index
-
 * [[Contributors]]
 * [[How to Contribute]]
 * [[Testing]]
