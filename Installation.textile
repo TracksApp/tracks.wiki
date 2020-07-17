@@ -6,11 +6,13 @@ Installing tracks from source code is complicated. Possible ways of getting trac
 * [[Installation/Docker|Docker image]]
 * "TurnKey Linux":https://www.turnkeylinux.org/tracks offers prebuilt Tracks appliances in several formats.
 * If you want to use a hosted service, then look at the list of free and commercial tracks hosted services at [[Hosted Tracks]].
-* You can also install the source yourself.
+* You can also install the source yourself. The main installation instructions are available in "doc/installation.md":https://github.com/TracksApp/tracks/blob/master/doc/installation.md. Below are some more specific instructions for distributions and hosting providers.
 
-h2. Installing the system from source code:
+*Note:* The distribution and hosting service specific instructions are likely to get out-of-date if they haven't been updated recently. Please update them if you notice something missing or wrong. The maintainer only updates the instructions mentioned above.
 
-The main installation instructions are available in "doc/installation.md":https://github.com/TracksApp/tracks/blob/master/doc/installation.md . Below are some more specific instructions on various platforms.
+h2. Distribution-specific instructions
+
+Below are some more specific instructions on various platforms.
 
 Not very recently updated installation instructions
 
@@ -38,10 +40,6 @@ Past install instructions
 * [[Scientific Linux (RH5 clone)]]
 * [[Apache]]
 * [[OpenSolaris]]
-
-h2. Installing from other than source code:
-
-* [[Tracks 2.3.0 on Docker]]
  
 h2. Specific instructions for webhosters:
 
