@@ -20,15 +20,16 @@ If all went to plan, you should now be able to reach Tracks in http://localhost:
 
 You can override database connection details by defining the environment variables in the run command, for example ”-e DATABASE_USERNAME=tracks_dev”.
 
-|Name              |Default  |For PostgreSQL |
-|------------------|---------|---------------|
-|DATABASE_NAME     |tracks   |               |
-|DATABASE_HOST     |db       |               |
-|DATABASE_PORT     |3306     |5432           |
-|DATABASE_USERNAME |tracks   |               |
-|DATABASE_PASSWORD |password |               |
-|DATABASE_TYPE     |mysql2   |postgresql     |
-|DATABASE_ENCODING |utf8     |unicode        |
+|Name              |Default    |For PostgreSQL |
+|------------------|-----------|---------------|
+|DATABASE_NAME     |tracks     |               |
+|DATABASE_HOST     |db         |               |
+|DATABASE_PORT     |3306       |5432           |
+|DATABASE_USERNAME |tracks     |               |
+|DATABASE_PASSWORD |password   |               |
+|DATABASE_TYPE     |mysql2     |postgresql     |
+|DATABASE_ENCODING |utf8       |unicode        |
+|RAILS_ENV         |production |
 
 ### Override files
 
