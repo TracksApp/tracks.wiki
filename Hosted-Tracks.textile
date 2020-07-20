@@ -3,4 +3,4 @@ Ready made installations of Tracks provided by users: you just need to sign up f
 Please note that these are provided by users as a service, and they have no other connection to the Tracks project. They may be based on older or modified versions of Tracks. If you have problems using these services, please contact the provider.
 
 |_. Page |_. Information |_. Tracks Version |_. Signup |
-| "Taskitin.fi":https://www.taskitin.fi | Taskitin.fi is an up-to-date and fully maintained professional Tracks hosting. Free 30 day trial. | 2.4.2 | "https://www.taskitin.fi/signup":https://www.taskitin.fi/signup |
+| "Taskitin.fi":https://www.taskitin.fi | Taskitin.fi is an up-to-date and fully maintained professional Tracks hosting. Free 30 day trial, 4 € / month thereafter. | 2.4.2 | "https://www.taskitin.fi/signup":https://www.taskitin.fi/signup |
