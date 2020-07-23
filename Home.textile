@@ -12,13 +12,4 @@ Using the GTD method as a model, there are three main components to Tracks: Next
 * *Contexts*: Contexts are very flexible, and can be places, states of mind or modes of working in which actions can be taken. Next actions can be assigned to and sorted by context so that you know when you are able to make progress with items. e.g. "Library", "Shops" or "Tired".
 * *Projects*: any goal which requires more than one next action to take it to completion is a Project. In Tracks, you can view your next actions by Project.
 
-Find out more:
-
-* [[Installation]]
-* Using a web-hosted install: [[Hosted Tracks]]
-* [[Keyboard Shortcuts]]
-* [[Tips and Tricks]]
-* [[Help-&-Support]]
-* [[Development Index]]
-* [[Integration]]
-* [[Contributors]]
+Find out more using the links in the sidebar.
