@@ -9,3 +9,5 @@ h2. Sections
 
 * [[Installation]]
 * [[How to use Tracks for a Get Things Done process?|GTD-on-Tracks]]
+* [[Keyboard shortcuts]]
+* [[Tips and tricks]]
