@@ -40,7 +40,7 @@ An example could be:
 Actions can have due dates.
 You may want to get the birthday present in time, so make sure to define the due date accordingly.
 Additionally, actions can have "Show from" dates.
-Set a "Show from" date if you know that you don't can/want/need to deal with it until a certain day.
+Set a "Show from" date if you know that you can't or don't want/need to deal with it until a certain day.
 Deferring actions to another day removes them from your current list of actions until the specified day.
 
 If something requires multiple actions, put them into a *Project*.
@@ -71,12 +71,10 @@ Weekly review:
  * Think about what became irrelevant
  * Make sure everything in your head is also reflected in Tracks
 
-
 ## First Setup
 It is worth to take a weekend and gather everything that you consider "something I need to do".
 Once you've identified all the things, even those you wont get into for the next 3 years, put them in your system.
-This doesn't only apply to Tracks or GTD in general, but every personal time management system, si
-
+This doesn't only apply to Tracks or GTD in general, but every personal time management system, since this allows you to stop thinking about these ”other things to do” and concentrate on the matter at hand.
 
 ## Tips & Tricks
  * Use repeating actions to schedule a weekly review
