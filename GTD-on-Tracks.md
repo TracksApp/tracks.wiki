@@ -1,5 +1,3 @@
-# GTD on Tracks
-
 [Getting Things Done](https://en.wikipedia.org/wiki/Getting_Things_Done) (GTD) by David Allen is a personal time management method to organize and manage all the things to do in your private and professional life.
 GTD could be implemented with a pen, paper and folders, but using a tool like Tracks automates many tedious tasks and is very recommended.
 
