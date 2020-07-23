@@ -3,7 +3,7 @@ h2. Where to find information
 * This manual
 * The Tracks community: "mailing list":http://groups.google.com/group/TracksApp, "Gitter chat":https://gitter.im/TracksApp/tracks, "IRC #Tracks@Freenode":https://webchat.freenode.net/#Tracks
 
-If you encounter a bug or have a feature request, please report it: https://github.com/TracksApp/tracks/issues
+If you encounter a bug or have a feature request, please report it "in the issue queue":https://github.com/TracksApp/tracks/issues.
 
 h2. Sections
 
