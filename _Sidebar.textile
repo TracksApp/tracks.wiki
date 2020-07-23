@@ -1,10 +1,8 @@
 * [[Installation]]
-* [[Help & Support]]
+* [[User manual and help]]
 * [[Keyboard Shortcuts]]
 * [[Tips and Tricks]]
 * [[Development and contributions]]
 * [[Hosted Tracks]]
 * [[Integration]]
 * [[Contributors]]
-* [[Users Manual]]
-
