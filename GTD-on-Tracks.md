@@ -41,7 +41,7 @@ Actions can have due dates.
 You may want to get the birthday present in time, so make sure to define the due date accordingly.
 Additionally, actions can have "Show from" dates.
 Set a "Show from" date if you know that you can't or don't want/need to deal with it until a certain day.
-Deferring actions to another day removes them from your current list of actions until the specified day.
+Deferring actions to another day removes them from your current list of actions until the specified day. You can see deferred actions in the Tickler view.
 
 If something requires multiple actions, put them into a *Project*.
 When defining the project itself requires work already, you could create a "plan project XYZ" action.
