@@ -1,4 +1,4 @@
-* [[User manual and help]]
+* [[User manual]]
 ** [[Installation]]
 *** [[Hosted Tracks]]
 ** [[GTD-on-Tracks]]
