@@ -8,6 +8,6 @@ If you encounter a bug or have a feature request, please report it "in the issue
 h2. Sections
 
 * [[Installation]]
-* [[How to use Tracks for a Get Things Done process?|GTD-on-Tracks]]
+* [[How to use Tracks for Getting Things Done?|GTD-on-Tracks]]
 * [[Keyboard shortcuts]]
 * [[Tips and tricks]]
