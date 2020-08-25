@@ -3,7 +3,7 @@ h1. Installation
 h2. General information
 
 Installing tracks from source code is complicated. Possible ways of getting tracks running are:
-* Docker image run on either Docker Compose or directly as a container
+* Docker image run on either Docker Compose or directly as a "container":https://hub.docker.com/r/tracksapp/tracks
 * Custom environment installing the necessary libraries and installing the source yourself.
 * "TurnKey Linux":https://www.turnkeylinux.org/tracks offers prebuilt Tracks appliances in several formats.
 * If you want to use a hosted service, then look at the list of free and commercial tracks hosted services at [[Hosted Tracks]].
