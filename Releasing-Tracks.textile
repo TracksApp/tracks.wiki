@@ -21,6 +21,5 @@ git push upstream --tags</code></pre>
 # Publicize the new release
 ** Post on the Tracks website
 ** Update the IRC topic
-** Update the Gitter topic
 ** Email the mailing list
 ** Post to Twitter
