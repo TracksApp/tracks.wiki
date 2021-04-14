@@ -33,87 +33,77 @@
 <h3>Install Ruby</h3>
     <p>Tracks requires Ruby 2.5 or greater. Most of the testing is done with 2.6.</p>
     <blockquote>
-      <p>&gt;apt install unzip</p>
-      <p>&gt;apt install zlib1g-dev</p>
-      <p>&gt;apt install ruby</p>
-      <p>&gt;apt install rubygems</p>
-      <p>&gt;apt install bundler</p>
-      <p>&gt;apt install thin</p>
-      <p>&gt;apt install build-essential</p>
-      <p>&gt;apt install libapache2-mod-passenger</p>
-      <p>&gt;apt install libssl-dev</p>
-      <p>&gt;apt install libpq-dev</p>
-      <p>&gt;apt install libxml2-dev</p>
-      <p>&gt;apt install libxslt-dev</p>
-      <p>&gt;apt install libsqlite3-dev</p>
-      <p>
-        <br/>
-      </p>
-      <p># if you use MySQL database</p>
-      <p>&gt;apt install libmysqlclient-dev</p>
-      <p>
-        <br/>
-      </p>
-      <p>#if you use Maria database</p>
-      <p>&gt;apt install libmariadbd-dev # for de server, the last letter d means demon</p>
-      <p>&gt;apt install libmariadb-dev # for the client</p>
+&gt;apt install unzip<br/>
+&gt;apt install zlib1g-dev<br/>
+&gt;apt install ruby<br/>
+&gt;apt install rubygems<br/>
+&gt;apt install bundler<br/>
+&gt;apt install thin<br/>
+&gt;apt install build-essential<br/>
+&gt;apt install libapache2-mod-passenger<br/>
+&gt;apt install libssl-dev<br/>
+&gt;apt install libpq-dev<br/>
+&gt;apt install libxml2-dev<br/>
+&gt;apt install libxslt-dev<br/>
+&gt;apt install libsqlite3-dev<br/>
+<br/>
+# if you use MySQL database<br/>
+&gt;apt install libmysqlclient-dev<br/>
+<br/>
+#if you use Maria database<br/>
+&gt;apt install libmariadbd-dev # for de server, the last letter d means demon<br/>
+&gt;apt install libmariadb-dev # for the client<br/>
     </blockquote>
       <p>
         <br/>
       </p>
 <p>Just for informative purpose I noted down also the dependent packages which are automatically installed. This is handy to track problems due to missing packages on dependencies broken due to updates/upgrades</p>
-      <p>&gt;apt install rubygems</p>
-      <p>#  forces</p>
-      <p>#  &gt;apt install ruby2.7</p>
-      <p>#  &gt;apt install fonts-lato</p>
-      <p>#  &gt;apt install libruby2.7</p>
-      <p>#  &gt;apt install rake</p>
-      <p>#  &gt;apt install ruby-minitest</p>
-      <p>#  &gt;apt install ruby-net-telnet</p>
-      <p>#  &gt;apt install ruby-power-assert</p>
-      <p>#  &gt;apt install ruby-test-unit</p>
-      <p>#  &gt;apt install ruby-xmlrpc</p>
-      <p>#  &gt;apt install rubygems-integration</p>
-      <p>#  and suggests</p>
-      <p>#  &gt;apt install ri</p>
-      <p>#  &gt;apt install ruby-dev</p>
-      <p>
-        <br/>
-      </p>
-      <p>&gt;apt install bundler</p>
-      <p>#  forces</p>
-      <p>#  &gt;apt install libgmp-dev</p>
-      <p>#  &gt;apt install libgmpxx4ldbl</p>
-      <p>#  &gt;apt install ruby-bundler</p>
-      <p>#  &gt;apt install ruby-connection-pool</p>
-      <p>#  &gt;apt install ruby-dev</p>
-      <p>#  &gt;apt install ruby-molinillo</p>
-      <p>#  &gt;apt install ruby-net-http-persistent</p>
-      <p>#  &gt;apt install ruby-thor</p>
-      <p>#  &gt;apt install ruby2.7-dev</p>
-      <p>#  &gt;apt install ruby2.7-doc</p>
-      <p>#  and suggests</p>
-      <p>#  &gt;apt install gmp-doc</p>
-      <p>#  &gt;apt install libgmp10-doc</p>
-      <p>#  &gt;apt install libmpfr-dev</p>
-      <p>
-        <br/>
-      </p>
-      <p>&gt;apt install thin</p>
-      <p>#  forces</p>
-      <p>#  &gt;apt install ruby-daemons</p>
-      <p>#  &gt;apt install ruby-eventmachine</p>
-      <p>
-        <br/>
-      </p>
-      <p>&gt;apt install libapache2-mod-passenger</p>
-      <p>#  forces</p>
-      <p>#  &gt;apt install passengerrake time:zones:local</p>
-      <p>#  &gt;apt install ruby-rack</p>
-      <p>#  and suggests</p>
-      <p>#  &gt;apt install nodejs</p>
-      <p>#  &gt;apt install passenger-doc</p>
-      <p>#  &gt;apt install rails</p>
+&gt;apt install rubygems<br/>
+#  forces<br/>
+#  &gt;apt install ruby2.7<br/>
+#  &gt;apt install fonts-lato<br/>
+#  &gt;apt install libruby2.7<br/>
+#  &gt;apt install rake<br/>
+#  &gt;apt install ruby-minitest<br/>
+#  &gt;apt install ruby-net-telnet<br/>
+#  &gt;apt install ruby-power-assert<br/>
+#  &gt;apt install ruby-test-unit<br/>
+#  &gt;apt install ruby-xmlrpc<br/>
+#  &gt;apt install rubygems-integration<br/>
+#  and suggests<br/>
+#  &gt;apt install ri<br/>
+#  &gt;apt install ruby-dev<br/>
+<br/>
+&gt;apt install bundler<br/>
+#  forces<br/>
+#  &gt;apt install libgmp-dev<br/>
+#  &gt;apt install libgmpxx4ldbl<br/>
+#  &gt;apt install ruby-bundler<br/>
+#  &gt;apt install ruby-connection-pool<br/>
+#  &gt;apt install ruby-dev<br/>
+#  &gt;apt install ruby-molinillo<br/>
+#  &gt;apt install ruby-net-http-persistent<br/>
+#  &gt;apt install ruby-thor<br/>
+#  &gt;apt install ruby2.7-dev<br/>
+#  &gt;apt install ruby2.7-doc<br/>
+#  and suggests<br/>
+#  &gt;apt install gmp-doc<br/>
+#  &gt;apt install libgmp10-doc<br/>
+#  &gt;apt install libmpfr-dev<br/>
+<br/>
+&gt;apt install thin<br/>
+#  forces<br/>
+#  &gt;apt install ruby-daemons<br/>
+#  &gt;apt install ruby-eventmachine<br/>
+<br/>
+&gt;apt install libapache2-mod-passenger<br/>
+#  forces<br/>
+#  &gt;apt install passengerrake time:zones:local<br/>
+#  &gt;apt install ruby-rack<br/>
+#  and suggests<br/>
+#  &gt;apt install nodejs<br/>
+#  &gt;apt install passenger-doc<br/>
+#  &gt;apt install rails<br/>
 <h3>Fix bundler</h3>
 <p>Unfortunately bundler is broken in the actual Ubuntu/Debian distribution. Follow the instructions at 
 [[Ubuntu bundler broken due to ruby thor dependency - explanation and workaround]] to fix it.</p>
