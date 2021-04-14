@@ -359,17 +359,17 @@ mysql&gt; quit
 <p>------------</p>
 <p>next time just connect using your internet browser to</p>
 <p>
-  <a href="http://localhost:8079/"</a>
+  <a href="http://localhost:8079/">http://localhost:8079/</a>
 </p>
 <p>or http://{ip of the machine with apache}:8079/</p>
 <p>e.g. http://192.168.11.15:8079/
 </p>
 
 <p>
-  if you used port 80 you go can directly <a href="http://localhost/"</a>
+  if you used port 80 you go can directly <a href="http://localhost/">http://localhost/</a>
 </p>
 <p>------------</p>
 <p>My calendar was in russian!!!</p>
 <p>The problem is explained in this issue</p>
-<p> <a href="https://github.com/TracksApp/tracks/issues/2553"</a> </p>
+<p> <a href="https://github.com/TracksApp/tracks/issues/2553">https://github.com/TracksApp/tracks/issues/2553</a> </p>
 <p>I posted there a workaround.</p>
