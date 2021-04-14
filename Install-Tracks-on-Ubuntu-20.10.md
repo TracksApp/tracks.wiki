@@ -19,16 +19,9 @@
       <p>&gt;sudo -i</p>
     </blockquote>
     <p>at the beginning to avoid all the sudos during the installation</p>
-    <p>
-      <br/>
-    </p>
-    <h3>Install LAMP</h3>
-    <p>
-      <br/>
-    </p>
+<h3>Install LAMP</h3>
     <p>LAMP = Linux, Apache, MySQL, PHP</p>
     <p>We'll just install Apache and MySQL</p>
-    <h4>Install Apache and MySQL</h4>
     <blockquote>&gt;apt install apache2<br/> 
 &gt;apt install mysql-server<br/> 
 &gt;apt install mysql-client<br/>
@@ -37,14 +30,38 @@
 &gt;systemctl enable mysql<br/>
 &gt;systemctl start mysql.service</blockquote>
 <p>The last three lines set to automatically start Apache web server and MySQL database server when you boot and starts the MySQL (Apache is still off). For more information see [[Apache tips]] and [[MySQL tips]]</p>
-    <h3>Install Ruby</h3>
-    <br/>
+<h3>Install Ruby</h3>
     <p>Tracks requires Ruby 2.5 or greater. Most of the testing is done with 2.6.</p>
-<p>Just for informative purpose I noted down also the dependent packages which are automatically installed. This is handy to track problems due to missing packages on dependencies broken due to updates/upgrades</p>
     <blockquote>
       <p>&gt;apt install unzip</p>
       <p>&gt;apt install zlib1g-dev</p>
       <p>&gt;apt install ruby</p>
+      <p>&gt;apt install rubygems</p>
+      <p>&gt;apt install bundler</p>
+      <p>&gt;apt install thin</p>
+      <p>&gt;apt install build-essential</p>
+      <p>&gt;apt install libapache2-mod-passenger</p>
+      <p>&gt;apt install libssl-dev</p>
+      <p>&gt;apt install libpq-dev</p>
+      <p>&gt;apt install libxml2-dev</p>
+      <p>&gt;apt install libxslt-dev</p>
+      <p>&gt;apt install libsqlite3-dev</p>
+      <p>
+        <br/>
+      </p>
+      <p># if you use MySQL database</p>
+      <p>&gt;apt install libmysqlclient-dev</p>
+      <p>
+        <br/>
+      </p>
+      <p>#if you use Maria database</p>
+      <p>&gt;apt install libmariadbd-dev # for de server, the last letter d means demon</p>
+      <p>&gt;apt install libmariadb-dev # for the client</p>
+    </blockquote>
+      <p>
+        <br/>
+      </p>
+<p>Just for informative purpose I noted down also the dependent packages which are automatically installed. This is handy to track problems due to missing packages on dependencies broken due to updates/upgrades</p>
       <p>&gt;apt install rubygems</p>
       <p>#  forces</p>
       <p>#  &gt;apt install ruby2.7</p>
@@ -60,6 +77,9 @@
       <p>#  and suggests</p>
       <p>#  &gt;apt install ri</p>
       <p>#  &gt;apt install ruby-dev</p>
+      <p>
+        <br/>
+      </p>
       <p>&gt;apt install bundler</p>
       <p>#  forces</p>
       <p>#  &gt;apt install libgmp-dev</p>
@@ -86,7 +106,6 @@
       <p>
         <br/>
       </p>
-      <p>&gt;apt install build-essential</p>
       <p>&gt;apt install libapache2-mod-passenger</p>
       <p>#  forces</p>
       <p>#  &gt;apt install passengerrake time:zones:local</p>
@@ -95,55 +114,25 @@
       <p>#  &gt;apt install nodejs</p>
       <p>#  &gt;apt install passenger-doc</p>
       <p>#  &gt;apt install rails</p>
-      <p>
-        <br/>
-      </p>
-      <p>&gt;<s>apt install libopenssl-ruby</s>
-      </p>
-      <p>&gt;apt install libssl-dev</p>
-      <p>&gt;apt install libpq-dev</p>
-      <p>&gt;apt install libxml2-dev</p>
-      <p>&gt;apt install libxslt-dev</p>
-      <p>&gt;apt install libsqlite3-dev</p>
-      <p>
-        <br/>
-      </p>
-      <p># if you use MySQL database</p>
-      <p>&gt;apt install libmysqlclient-dev</p>
-      <p>
-        <br/>
-      </p>
-      <p>#if you use Maria database</p>
-      <p>&gt;apt install libmariadbd-dev # for de server, the last letter d means demon</p>
-      <p>&gt;apt install libmariadb-dev # for the client</p>
-    </blockquote>
-      <p>
-        <br/>
-      </p>
-    <h3>Fix bundler</h3>
+<h3>Fix bundler</h3>
 <p>Unfortunately bundler is broken in the actual Ubuntu/Debian distribution. Follow the instructions at 
 [[Ubuntu bundler broken due to ruby thor dependency - explanation and workaround]] to fix it.</p>
-      <p>
-        <br/>
-      </p>
-    <h3>Install Tracks</h3>
+<h3>Install Tracks</h3>
     <p>you can download a selected releases from <a href="https://github.com/TracksApp/tracks/releases/tag/v2.5.1">https://github.com/TracksApp/tracks/releases/tag/v2.5.1</a>
     </p>
+<p>For this guide I will copy directly from the git repository.</p>
     <p>
       <br/>
     </p>
-    <p>/var/www is where Apache2 expects to have the websites (in Ubuntu, Debian flavors)</p>
+    <p>go to the directory /var/www where Apache2 expects to have the websites (in Ubuntu, Debian flavors)</p>
     <blockquote>
       <p>&gt;cd /var/www</p>
-      <p>&gt;git clone <span class="nolink"> <span class="nolink">https://github.com/TracksApp/tracks.git</span> </span>
+      <p>&gt;git clone https://github.com/TracksApp/tracks.git
       </p>
     </blockquote>
-    <p>this will create the directory <strong>tracks</strong> and download the files from github</p>
-<p>------------</p>
+    <p>this will create the directory <strong>tracks</strong> and download the files from the github repository</p>
     <h3>Configure the parameter files</h3>
-    <p>
-      <br/>
-    </p>
+
     <p>create the configuration file database.yml from the file database.yml.tmpl</p>
     <p>create the configuration file site.yml from the file site.yml.tmpl</p>
     <p>
@@ -157,10 +146,7 @@
     <p>
       <br/>
     </p>
-<p>------------</p>
-database.yml
-<p>------------</p>
-
+<h4>edit the content of database.yml</h4>
         <p>you can use the nano text editor</p>
         <blockquote>
           <p>&gt;nano database.yml</p>
@@ -187,9 +173,7 @@ database.yml
           <p>  pool: 5</p>
           <p>  timeout: 5000</p>
         </blockquote>
-<p>------------</p>
-      <p>site.yml</p>
-<p>------------</p>
+<h4>edit the content of site.yml</h4>
         <p>you can use the nano text editor</p>
         <blockquote>
           <p>&gt;nano site.yml</p>
