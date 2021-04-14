@@ -136,7 +136,7 @@
 </blockquote>
 <p>Normally you edit only the "production" section</p>
 <p>the words in <b>bold</b> are the names you need to choose for the database, the user and password. This must match what you later use when manually create the database.</p>
-<p>The adapter <strong>mysql2</strong> is the one for MySQL of MariaDB</p>
+<p>The adapter <strong>mysql2</strong> is the one for MySQL or MariaDB</p>
 <blockquote>
 production:<br/>
   adapter: mysql2<br/>
