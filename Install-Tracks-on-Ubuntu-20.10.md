@@ -109,7 +109,7 @@
 <p>Unfortunately bundler is broken in the actual Ubuntu/Debian distribution. Follow the instructions at 
 [[Ubuntu bundler broken due to ruby thor dependency - explanation and workaround]] to fix it.</p>
 <h3>Install Tracks</h3>
-    <p>you can download a selected releases from <a href="https://github.com/TracksApp/tracks/releases/tag/v2.5.1">https://github.com/TracksApp/tracks/releases/tag/v2.5.1</a>
+    <p>you can download a selected releases from <a href="https://github.com/TracksApp/tracks/releases/">https://github.com/TracksApp/tracks/releases/</a>
     </p>
 <p>For this guide I will copy directly from the git repository.</p>
     <p>
