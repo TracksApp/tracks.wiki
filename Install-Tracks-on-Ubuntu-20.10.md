@@ -111,10 +111,7 @@
 <h3>Install Tracks</h3>
     <p>you can download a selected releases from <a href="https://github.com/TracksApp/tracks/releases/">https://github.com/TracksApp/tracks/releases/</a>
     </p>
-<p>For this guide I will copy directly from the git repository.</p>
-    <p>
-      <br/>
-    </p>
+<p>For this guide I will copy directly the files from the git repository.</p>
     <p>go to the directory /var/www where Apache2 expects to have the websites (in Ubuntu, Debian flavors)</p>
     <blockquote>
       <p>&gt;cd /var/www</p>
