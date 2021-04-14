@@ -348,29 +348,28 @@ mysql&gt; quit
 <ri:attachment ri:filename="tracks_02.png"/>
   </ac:image>
 </p>
-<p>
-  <a href="http://localhost/tracks">http://localhost:8079/tracks</a>
-</p>
+
 <p>If you need to access Tracks from a mobile/cellular phone browser, visit <a href="http://yourdomain.com/mobile/">http://yourdomain.com/mobile/</a>.</p>
 <p>This mobile version is a special, lightweight version of Tracks, designed to use on a mobile browser.</p>
 <p>
   <br/>
 </p>
-<p>Customise Tracks<br/> <br/>Once logged in, add some Contexts and Projects, and then go ahead and add your actions. You might also want to visit the Preferences page to edit various settings to your liking.</p>
+<h4>Customise Tracks<h4/>
+<p>Once logged in, add some Contexts and Projects, and then go ahead and add your actions. You might also want to visit the Preferences page to edit various settings to your liking.</p>
 <p>------------</p>
 <p>next time just connect using your internet browser to</p>
 <p>
-  http://localhost:8079/
+  <a href="http://localhost:8079/</a>
 </p>
 <p>or http://{ip of the machine with apache}:8079/</p>
 <p>e.g. http://192.168.11.15:8079/
 </p>
 
 <p>
-  if you used port 80 you go can directly http://localhost/
+  if you used port 80 you go can directly <a href="http://localhost/</a>
 </p>
 <p>------------</p>
 <p>My calendar was in russian!!!</p>
 <p>The problem is explained in this issue</p>
-<p>https://github.com/TracksApp/tracks/issues/2553</p>
+<p><a href="https://github.com/TracksApp/tracks/issues/2553</a></p>
 <p>I posted there a workaround.</p>
