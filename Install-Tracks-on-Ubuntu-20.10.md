@@ -366,7 +366,7 @@ mysql&gt; quit
 </p>
 
 <p>
-  if you used port 80 you go can directly <a href="http://localhost/">http://localhost/</a>
+  if you used port 80 you can go directly <a href="http://localhost/">http://localhost/</a>
 </p>
 <p>------------</p>
 <p>My calendar was in russian!!!</p>
