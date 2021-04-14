@@ -29,7 +29,7 @@
     <blockquote>
       <p>&gt;systemctl status mysql.service</p>
     </blockquote>
-    <p>also check the error with</p>
+    <p>also check the errors with</p>
     <blockquote>
       <p>&gt;journalctl -xe</p>
     </blockquote>
