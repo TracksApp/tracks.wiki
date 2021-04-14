@@ -369,3 +369,8 @@ mysql&gt; quit
 <p>
   if you used port 80 you go can directly http://localhost/
 </p>
+<p>------------</p>
+<p>My calendar was in russian!!!</p>
+<p>The problem is explained in this issue</p>
+<p>https://github.com/TracksApp/tracks/issues/2553</p>
+<p>I posted there a workaround.</p>
