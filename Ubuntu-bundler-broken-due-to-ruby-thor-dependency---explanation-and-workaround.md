@@ -45,4 +45,4 @@
     </p>
     <p>Once the modifications done, the files will refer to the relative /vendor/molinillo and /vendor/thor directories that were removed in the fork of Ubuntu/Debian so you need to copy both directories from the upstream into </p>
 <p>/usr/share/rubygems-integration/all/gems/bundler-2.1.4/lib/bundler/vendor</p>
-<p>You can run now bundler with its magic restored :)</p>
+<p>You can now run bundler with its magic restored :) </p>
