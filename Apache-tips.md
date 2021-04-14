@@ -23,6 +23,9 @@
   <br/>
 </p>
 <p>If you have a name inside /etc/hostname you can also use that name instead of localhost.</p>
+<p>
+  <br/>
+</p>
 <h4>some errors I encountered</h4>
 <p>when checking the stauts I get</p>
 <blockquote>
