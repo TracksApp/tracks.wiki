@@ -25,6 +25,7 @@ Not very recently updated installation instructions
 * [[Ubuntu 11.04 with lighttpd]] and SSL for Tracks 2.0 (or git sources)
 * [[Installing Tracks 2.0 on Ubuntu 12.04 (rvm)]]
 * [[Installing Tracks 2.1 on Ubuntu 12.04]]
+* [[Install Tracks on Ubuntu 20.10]]
 * [[Installing Tracks from git on Gentoo (ebuild)]]
 * [[Installing Tracks on OpenShift and using Mailgun to email todos to Tracks]]
 * [[Installing Tracks 2.2.2 on CentOS 6.5 Minimal x86_64]]
