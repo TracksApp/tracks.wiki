@@ -1,1 +1,1 @@
-    <p>the directory /var/www is where Apache2 expects to have the websites (in Ubuntu, Debian flavors)</p>
+<p>the directory /var/www is where Apache2 expects to have the websites (in Ubuntu, Debian flavors)</p>
