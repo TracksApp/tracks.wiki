@@ -335,16 +335,19 @@ mysql&gt; quit
 <p>Open the URL <a href="http://localhost:8079/signup">http://localhost:8079/signup</a> to start tracks for the first time</p>
 <p>Later from the admin account you can create as many users as you want.</p>
 <p>
-![ubuntu_tracks_01](https://user-images.githubusercontent.com/59388944/114771899-6cf62980-9d6d-11eb-9dc3-cf08a9c5c37b.png)
+     <ac:image ac:height="250">
+        <ri:url ri:value="https://user-images.githubusercontent.com/59388944/114771899-6cf62980-9d6d-11eb-9dc3-cf08a9c5c37b.png"/>
+      </ac:image>
 </p>
 <p>Note: this is NOT the same user as the MySQL user you defined for the database.</p>
 <p>fill the fields with</p>
 <p><code>user:</code>daniel</p>
 <p><code>pass:</code>dAnIeL</p>
 <p>
-![ubuntu_tracks_02](https://user-images.githubusercontent.com/59388944/114771909-6f588380-9d6d-11eb-9ad4-3035d4f78f44.png)
+     <ac:image ac:height="250">
+        <ri:url ri:value="https://user-images.githubusercontent.com/59388944/114771909-6f588380-9d6d-11eb-9ad4-3035d4f78f44.png"/>
+      </ac:image>
 </p>
-
 <p>If you need to access Tracks from a mobile/cellular phone browser, visit <a href="http://yourdomain.com/mobile/">http://yourdomain.com/mobile/</a>.</p>
 <p>This mobile version is a special, lightweight version of Tracks, designed to use on a mobile browser.</p>
 <p>
