@@ -1,3 +1,7 @@
+This tips were prepared for [[Install Tracks 2.5 on Ubuntu 20.10]]
+<p>
+  <br/>
+</p>
 <p>the directory /var/www is where Apache2 expects to have the websites (in Ubuntu, Debian flavors)</p>
 <p>
   <br/>
