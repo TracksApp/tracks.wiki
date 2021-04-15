@@ -1,4 +1,4 @@
-This tips were prepared for [[Install Tracks-2.5 on Ubuntu 20.10]]
+This tips were prepared for [[Install Tracks 2.5 on Ubuntu 20.10]]
 
 <h3 class="title">MySQL 8.0 Reference Manual</h3>
     <p>
