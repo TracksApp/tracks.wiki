@@ -22,7 +22,7 @@ Not very recently updated installation instructions
 
 * [[Debian 6.0 minimal setup]]
 * [[Ubuntu 11.04 minimal setup]] with Tracks 2.0 (or git sources)
-* [[Ubuntu 11.04 with lighttpd]] and SSL for Tracks 2.0 (or git sources)
+* [[Install Tracks 2.0 on Ubuntu 11.04 with lighttpd]] and SSL for Tracks 2.0 (or git sources)
 * [[Install Tracks 2.1 on Ubuntu 12.04]]
 * [[Install Tracks 2.5 on Ubuntu 20.10]]
 * [[Installing Tracks from git on Gentoo (ebuild)]]
