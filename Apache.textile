@@ -1,3 +1,5 @@
 h1. Apache
 
 See "this post":http://getontracks.org/forums/viewthread/284/ on the forum for configuring Tracks behind Apache.
+
+"Apache tips":https://github.com/TracksApp/tracks/wiki/Apache-tips
