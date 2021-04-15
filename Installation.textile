@@ -38,7 +38,7 @@ Past install instructions
 * [[Windows]] (or install on a USB stick using [[this guide|files/TracksWindowsUSBInstall.pdf]])
 * [[Windows 7 64 bit]] 
 * [[Linux Debian]]
-* [[Linux Ubuntu]]
+* [[Install Tracks 1.7.1 on Ubuntu 10.04]]
 * [[Linux opensuse]]
 * [[FreeBSD]]
 * [[Fedora]]
