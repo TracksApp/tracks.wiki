@@ -1,5 +1,10 @@
-This tips were prepared for [[Install Tracks 2.5 on Ubuntu 20.10]]
-
+<p>This tips were prepared for [[Install Tracks 2.5 on Ubuntu 20.10]]</p>
+<p>
+  <br/>
+</p><p>[[log-files-locations]]</p>
+<p>
+  <br/>
+</p>
 <h3 class="title">MySQL 8.0 Reference Manual</h3>
     <p>
       <a href="https://dev.mysql.com/doc/refman/8.0/en/">https://dev.mysql.com/doc/refman/8.0/en/</a>
