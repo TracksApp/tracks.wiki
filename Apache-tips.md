@@ -1,4 +1,8 @@
-This tips were prepared for [[Install Tracks 2.5 on Ubuntu 20.10]]
+<p>This tips were prepared for [[Install Tracks 2.5 on Ubuntu 20.10]]</p>
+<p>
+  <br/>
+</p>
+</p><p>[[log-files-locations]]</p>
 <p>
   <br/>
 </p>
