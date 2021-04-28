@@ -21,6 +21,9 @@
       <br/>
     </p>
 <h2>MySQL database servr logs</h2>
+    <p>
+      <br/>
+    </p>
 <h2>Passenger</h2>
 <p>by default the Passenger log file is the global (not the per-vhost) Apache error log file. This is typically located in /var/log/apache2/error_log. You can find out the exact location of the Passenger error log by running</p>
 <blockquote>
