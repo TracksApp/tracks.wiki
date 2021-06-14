@@ -14,7 +14,7 @@
 </blockquote>
 <h3>Move Gemfile </h3>
 <p>Move the files Gemfile and Gemfile.lock out of the /var/wwww/tracks directory</p>
-<p>Normally they are modified after the last "pull" (retrieval) of git so when you pull again git will inform a conflict due to the late modifications.</p>
+<p>Normally they are modified after the last "pull" (retrieval) of git so when you pull again git will inform a conflict due to the late modifications, so we move them to avoid the conflict.</p>
 <h3>Update the files from the repository</h3>
 <blockquote>
   <p>&gt;cd /var/www</p>
