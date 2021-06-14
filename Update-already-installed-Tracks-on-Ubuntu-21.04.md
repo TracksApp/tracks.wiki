@@ -17,7 +17,7 @@
 <p>Normally they are modified after the last "pull" (retrieval) of git so when you pull again git will inform a conflict due to the late modifications, so we move them to avoid the conflict.</p>
 <h3>Update the files from the repository</h3>
 <blockquote>
-  <p>&gt;cd /var/www</p>
+  <p>&gt;cd /var/www/tracks</p>
   <p>&gt;git pull</p>
 </blockquote>
 <h3>Check the parameter files</h3>
