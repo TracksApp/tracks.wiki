@@ -12,6 +12,10 @@ The official installation instructions covering the Docker and source install op
 
 *Note:* The distribution and hosting service specific instructions are likely to get out-of-date if they haven't been updated recently. Please update them if you notice something missing or wrong. The maintainer only updates the instructions mentioned above.
 
+h2. Update your already installed Tracks with the last modification on the repository
+* [[Update already installed Tracks on Ubuntu 21.04]]
+
+
 h2. Distribution-specific instructions
 
 Below are some more specific instructions on various platforms.
