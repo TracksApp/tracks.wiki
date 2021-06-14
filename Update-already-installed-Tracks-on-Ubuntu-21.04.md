@@ -35,6 +35,7 @@
 </blockquote>
 
 <h3>Adjust owner and owner group for the downloaded files</h3>
+<p>(may be this is not needed)</p)
 <p>All the files should be owned by the user ''www-data'' which is the user that runs Apache.</p>
 <p>To set the owner and the owner group of all the files to www-data, at /var/www execute</p>
 <blockquote>
@@ -73,7 +74,6 @@
 <h3>Precompile assets</h3>
 <blockquote>
 &gt;cd /var/www/tracks<br/>
-<s>&gt;rake --rakefile=/var/www/tracks/Rakefile assets:precompile RAILS_ENV=production</s><br/>
 &gt;bundle exec rake assets:precompile RAILS_ENV=production
 </blockquote>
 
