@@ -95,7 +95,7 @@ We will be installing all Ruby packages into this local folder for not messing u
 ```bash
 $ bundle config set --local path 'vendor/bundle'
 $ export RAILS_SERVE_STATIC_FILES=true
-$ bundle install --without=mysql,postgresql # Edit per your needs
+$ bundle install --without=mysql --without=postgresql # Edit per your needs
 ```
 
 Compile static assets
