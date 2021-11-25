@@ -25,4 +25,4 @@ git push upstream --tags</code></pre>
 ** Post on the Tracks website
 ** Update the IRC topic
 ** Email the mailing list
-** Post to Twitte
+** Post to Twitter
