@@ -7,7 +7,7 @@
 <blockquote>
 &gt;apt install default-libmysqlclient-dev
 </blockquote>
-seems that some mysqlclient upgrade didn't upgrade the dev lib)
+seems that some mysqlclient upgrade didn't upgrade the dev lib, [[https://github.com/TracksApp/tracks/issues/2776]] )
 </p>
 <p>
   <br/>
