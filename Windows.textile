@@ -2,7 +2,7 @@ h1. Windows
 
 h2. The easy way
 
-Again, I would recommend using a 'one-click' solution like "InstantRails":http://instantrails.rubyforge.org/wiki/wiki.pl or "Uniform Server":http://www.uniformserver.com/ to install a web server, MySQL and Ruby. Jim Strupp has written a detailed tutorial on installing Tracks 1.041 using Uniform Server, and also instructions for putting Tracks on a USB memory stick. You can download a PDF of the instructions "here":http://www.rousette.org.uk/projects/files/tracks_on_windows_installation.pdf.
+Again, I would recommend using a 'one-click' solution like "InstantRails":https://www.ps3cfw.com/cool.php?item=70966541 or "Uniform Server":https://www.ps3cfw.com/cool.php?item=70966541 to install a web server, MySQL and Ruby. Jim Strupp has written a detailed tutorial on installing Tracks 1.041 using Uniform Server, and also instructions for putting Tracks on a USB memory stick. You can download a PDF of the instructions "here":http://www.rousette.org.uk/projects/files/tracks_on_windows_installation.pdf.
 
 h2. The harder way
 
