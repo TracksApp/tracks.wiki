@@ -61,7 +61,7 @@ Tracks users apply tags in the following ways: (add your own)
 
 ### Can't get your links to work in the notes page
 
-Tracks currently filters the notes field and has two exceptions. If your href link uses a regular http, a message, or an onenote identifier, then Tracks will show the link. Otherwise, Tracks will just convert it into text in the notes field.
+Tracks currently filters the notes field for links and has three scenarios where it will show the link: either a regular href link, or an identifier for onenote (onenote://MYNOTE) or obsidian (obsidian://MYNOTE) . Otherwise, Tracks will just convert it into text in the notes field.
 
 # Debugging
 [[Apache tips]]
